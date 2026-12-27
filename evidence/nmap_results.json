@@ -1,0 +1,28 @@
+
+{
+    "scan_type": "TCP Connect Scan",
+    "target": "127.0.0.1",
+    "scan_status": "completed",
+    "tool": "Nmap",
+    "open_ports": [
+        {
+            "port": 135,
+            "protocol": "tcp",
+            "service": "msrpc",
+            "state": "open"
+        },
+        {
+            "port": 445,
+            "protocol": "tcp",
+            "service": "microsoft-ds",
+            "state": "open"
+        },
+        {
+            "port": 6646,
+            "protocol": "tcp",
+            "service": "unknown",
+            "state": "open"
+        }
+    ],
+    "note": "Results from a local loopback scan. These findings are not confirmed vulnerabilities."
+}

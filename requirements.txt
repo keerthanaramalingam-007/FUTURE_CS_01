@@ -1,0 +1,5 @@
+
+# WebSecure-Audit Python Dependencies
+
+# HTTP requests and website communication
+requests>=2.31.0,<3.0.0

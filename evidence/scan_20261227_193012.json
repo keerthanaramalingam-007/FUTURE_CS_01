@@ -1,0 +1,21 @@
+{
+    "target": "127.0.0.1",
+    "scan_date": "2026-12-27T19:30:12.806424",
+    "results": [
+        {
+            "port": "135",
+            "protocol": "tcp",
+            "service": "msrpc"
+        },
+        {
+            "port": "445",
+            "protocol": "tcp",
+            "service": "microsoft-ds"
+        },
+        {
+            "port": "6646",
+            "protocol": "tcp",
+            "service": "unknown"
+        }
+    ]
+}

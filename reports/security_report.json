@@ -1,0 +1,57 @@
+{
+    "project": "WebSecure Audit",
+    "website": "https://example.com",
+    "assessment_date": "2026-12-27 12:39:46 UTC",
+    "overall_risk": "High",
+    "risk_summary": {
+        "overall_risk": "High",
+        "total_findings": 5,
+        "high": 0,
+        "medium": 2,
+        "low": 3,
+        "risk_score": 7
+    },
+    "total_findings": 5,
+    "findings": [
+        {
+            "category": "Security Headers",
+            "name": "HTTP Strict Transport Security",
+            "severity": "Medium",
+            "status": "Missing",
+            "description": "Helps browsers use secure HTTPS connections.",
+            "recommendation": "Review and configure the strict-transport-security header."
+        },
+        {
+            "category": "Security Headers",
+            "name": "Content Security Policy",
+            "severity": "Medium",
+            "status": "Missing",
+            "description": "Controls permitted content sources.",
+            "recommendation": "Review and configure the content-security-policy header."
+        },
+        {
+            "category": "Security Headers",
+            "name": "X-Content-Type-Options",
+            "severity": "Low",
+            "status": "Missing",
+            "description": "Helps prevent MIME type sniffing.",
+            "recommendation": "Review and configure the x-content-type-options header."
+        },
+        {
+            "category": "Security Headers",
+            "name": "Referrer Policy",
+            "severity": "Low",
+            "status": "Missing",
+            "description": "Controls referrer information sharing.",
+            "recommendation": "Review and configure the referrer-policy header."
+        },
+        {
+            "category": "Security Headers",
+            "name": "Permissions Policy",
+            "severity": "Low",
+            "status": "Missing",
+            "description": "Controls access to browser features.",
+            "recommendation": "Review and configure the permissions-policy header."
+        }
+    ]
+}

@@ -1,0 +1,2197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZAP by Checkmarx Scanning Report</title>
+<link
+	href="2026-12-27-ZAP-Report-/normalize/normalize.css" rel="stylesheet">
+<link
+	href="2026-12-27-ZAP-Report-/themes/original/main.css" rel="stylesheet">
+<link
+	href="2026-12-27-ZAP-Report-/themes/original/colors.css" rel="stylesheet">
+</head>
+<body>
+	<header>
+		<h1>ZAP by Checkmarx Scanning Report</h1>
+		<p>
+			<span>Generated with</span> <a href="https://zaproxy.org"><img
+				src="2026-12-27-ZAP-Report-/zap32x32.png" alt="The ZAP logo" class="zap-logo">ZAP</a>
+			<span>on Sun 27 Dec 2026, at 20:37:45</span>
+		</p>
+		<p>ZAP Version: 2.17.1</p>
+		<p>
+			ZAP by <a href="https://checkmarx.com/">Checkmarx</a>
+		</p>
+	</header>
+
+	<main>
+
+		<section id="contents" class="contents">
+			<h2>Contents</h2>
+			<nav>
+				<ol>
+					<li><a
+						href="#about-this-report">About This Report</a>
+						<ol>
+							
+							<li><a
+								href="#report-parameters">Report Parameters</a></li>
+						</ol></li>
+					<data-th-block>
+					<li><a
+						href="#summaries">Summaries</a>
+						<ol>
+							<li><a
+								href="#risk-confidence-counts">Alert Counts by Risk and Confidence</a></li>
+							<li><a
+								href="#site-risk-counts">Alert Counts by Site and Risk</a></li>
+							<li><a
+								href="#alert-type-counts">Alert Counts by Alert Type</a></li>
+							<li><a
+								href="#insights">Insights</a></li>
+						</ol></li>
+					<li><a
+						href="#alerts">Alerts</a>
+						<ol>
+							
+							 
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-2-confidence-3"><span>Risk</span>=<span
+									class="risk-level">Medium</span>, <span>Confidence</span>=<span
+									class="confidence-level">High</span> <span>(1)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-2-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Medium</span>, <span>Confidence</span>=<span
+									class="confidence-level">Medium</span> <span>(1)</span></a></li>
+							
+							
+							  
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-1-confidence-3"><span>Risk</span>=<span
+									class="risk-level">Low</span>, <span>Confidence</span>=<span
+									class="confidence-level">High</span> <span>(2)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-1-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Low</span>, <span>Confidence</span>=<span
+									class="confidence-level">Medium</span> <span>(1)</span></a></li>
+							
+							
+							  
+							 
+						</ol></li>
+					<li><a
+						href="#appendix">Appendix</a>
+						<ol>
+							<li><a
+								href="#alert-types">Alert Types</a></li>
+						</ol></li>
+					</data-th-block>
+				</ol>
+			</nav>
+		</section>
+
+		<section
+			id="about-this-report" class="about-this-report">
+			<h2>About This Report</h2>
+
+			
+
+			<section
+				id="report-parameters">
+				<h3>Report Parameters</h3>
+				<div class="report-parameters--container">
+					<h4>Contexts</h4>
+					
+					
+					<p>No contexts were selected, so all contexts were included by default.</p>
+					  
+
+					<h4>Sites</h4>
+					
+					<p>The following sites were included:</p>
+					<ul class="sites-list">
+						<li><span class="site">https://clientservices.googleapis.com</span></li>
+						<li><span class="site">http://127.0.0.1:8000</span></li>
+					</ul>
+					
+					<p>(If no sites were selected, all sites were included by default.)</p>
+					<p>An included site must also be within one of the included contexts for its data to be included in the report.</p>
+
+					<h4>Risk levels</h4>
+					<p>
+						<span>Included</span>:
+						 
+						<span class="included-risk-codes"><span class="risk-level">High</span>, <span class="risk-level">Medium</span>, <span class="risk-level">Low</span>, <span class="risk-level">Informational</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						 <span>None</span>
+						
+					</p>
+
+					<h4>Confidence levels</h4>
+					<p>
+						<span>Included</span>:
+						
+						
+						<span class="included-confidence-codes"><span class="confidence-level">User Confirmed</span>, <span class="confidence-level">High</span>, <span class="confidence-level">Medium</span>, <span class="confidence-level">Low</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						
+						
+						<span class="included-confidence-codes"> <span class="confidence-level">User Confirmed</span>, <span class="confidence-level">High</span>, <span class="confidence-level">Medium</span>, <span class="confidence-level">Low</span>, <span class="confidence-level">False Positive</span></span>
+					</p>
+				</div>
+			</section>
+		</section>
+
+		
+		<section>
+			
+		</section>
+		
+		<section id="summaries" class="summaries">
+			<h2>Summaries</h2>
+
+			<section
+				id="risk-confidence-counts">
+				<h3>Alert Counts by Risk and Confidence</h3>
+				<table class="risk-confidence-counts-table">
+					<caption>
+						<p>This table shows the number of alerts for each level of risk and confidence included in the report.</p>
+						<p>(The percentages in brackets represent the count as a percentage of the total number of alerts included in the report, rounded to one decimal place.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%">
+						<col style="width: 14.0%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup"
+								colspan="5">Confidence</th>
+						</tr>
+						<tr>
+							<th scope="col">User Confirmed</th>
+							<th scope="col">High</th>
+							<th scope="col">Medium</th>
+							<th scope="col">Low</th>
+							<th scope="col">Total</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="5">Risk</th>
+							<th scope="row">High</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span class="additional-info-percentages">(0.0%)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Medium</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(20.0%)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(20.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>2</span><br> <span class="additional-info-percentages">(40.0%)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Low</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(40.0%)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(20.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>3</span><br> <span class="additional-info-percentages">(60.0%)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Informational</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span class="additional-info-percentages">(0.0%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row">Total</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(60.0%)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(40.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>5</span><br> <span
+								class="additional-info-percentages">(100%)</span></td>
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="site-risk-counts">
+				<h3>Alert Counts by Site and Risk</h3>
+				<table class="site-risk-counts-table">
+					<caption>
+						<p>This table shows, for each site for which one or more alerts were raised, the number of alerts raised at each risk level.</p>
+						<p>Alerts with a confidence level of &quot;False Positive&quot; have been excluded from these counts.</p>
+						<p>(The numbers in brackets are the number of alerts raised for the site at or above that risk level.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup" colspan="4">Risk</th>
+						</tr>
+						<tr>
+							<th scope="col">
+								<span>High</span><br>  <span
+									class="additional-info-percentages">(= High)</span>  
+							</th>
+							<th scope="col">
+								<span>Medium</span><br>   <span
+									class="additional-info-percentages">(&gt;= Medium)</span> 
+							</th>
+							<th scope="col">
+								<span>Low</span><br>   <span
+									class="additional-info-percentages">(&gt;= Low)</span> 
+							</th>
+							<th scope="col">
+								<span>Informational</span><br>   <span
+									class="additional-info-percentages">(&gt;= Informational)</span> 
+							</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="2">Site</th>
+							<th scope="row">https://clientservices.googleapis.com</th>
+							
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(1)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(1)</span></td>
+							
+						</tr>
+						<tr>
+							
+							<th scope="row">http://127.0.0.1:8000</th>
+							
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(2)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(4)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(4)</span></td>
+							
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="alert-type-counts">
+				<h3>Alert Counts by Alert Type</h3>
+				<table class="alert-type-counts-table">
+					<caption>
+						<p>This table shows the number of alerts of each alert type, together with the alert type&#39;s risk level.</p>
+						<p>(The percentages in brackets represent each count as a percentage, rounded to one decimal place, of the total number of alerts included in this report.)</p>
+					</caption>
+					<thead>
+						<tr>
+							<th scope="col">Alert type</th>
+							<th scope="col">Risk</th>
+							<th scope="col">Count</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-0">Content Security Policy (CSP) Header Not Set</a></th>
+							<td class="risk-level">Medium</td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(20.0%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-1">Missing Anti-clickjacking Header</a></th>
+							<td class="risk-level">Medium</td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(20.0%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-2">Server Leaks Version Information via &quot;Server&quot; HTTP Response Header Field</a></th>
+							<td class="risk-level">Low</td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(40.0%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-3">Strict-Transport-Security Header Not Set</a></th>
+							<td class="risk-level">Low</td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(20.0%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-4">X-Content-Type-Options Header Missing</a></th>
+							<td class="risk-level">Low</td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(40.0%)</span></td>
+						</tr>
+					</tbody>
+					<tfoot>
+						<tr>
+							<th scope="row">Total</th>
+							<td></td>
+							<td>5</td>
+						</tr>
+					</tfoot>
+				</table>
+			</section>
+			
+			<section
+				id="insights">
+				<h3 class="left-header">Insights</h3>
+				
+				<table class="insights-table">
+						<caption>
+						<p>This table shows information that is likely to be very relevant to you, but which is not related to vulnerabilities, or potentially even related to the application in question.</p>
+					</caption>
+					<thead>
+					<tr>
+						<th scope="col">Level</th>
+						<th scope="col">Reason</th>
+						<th scope="col">Site</th>
+						<th scope="col">Description</th>
+						<th scope="col">Statistic</th>
+					</tr>
+					</thead>
+					<tbody>
+					
+						<tr>
+						<td class="risk-2">
+							<div>Medium</div>
+						</td>
+						<td>
+							<div>Exceeded Low</div>
+						</td>
+						<td>
+							<div></div>
+						</td>
+						<td>
+							<div>Percentage of memory used</div>
+						</td>
+						<td align="center">
+							<div>90   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-1">
+							<div>Low</div>
+						</td>
+						<td>
+							<div>Warning</div>
+						</td>
+						<td>
+							<div></div>
+						</td>
+						<td>
+							<div>ZAP errors logged - see the zap.log file for details</div>
+						</td>
+						<td align="center">
+							<div>1   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-1">
+							<div>Low</div>
+						</td>
+						<td>
+							<div>Warning</div>
+						</td>
+						<td>
+							<div></div>
+						</td>
+						<td>
+							<div>ZAP warnings logged - see the zap.log file for details</div>
+						</td>
+						<td align="center">
+							<div>1   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1:8000</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 2xx</div>
+						</td>
+						<td align="center">
+							<div>100 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1:8000</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/html</div>
+						</td>
+						<td align="center">
+							<div>100 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1:8000</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with method GET</div>
+						</td>
+						<td align="center">
+							<div>100 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1:8000</div>
+						</td>
+						<td>
+							<div>Count of total endpoints</div>
+						</td>
+						<td align="center">
+							<div>1   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1:8000</div>
+						</td>
+						<td>
+							<div>Percentage of slow responses</div>
+						</td>
+						<td align="center">
+							<div>100 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://clientservices.googleapis.com</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 2xx</div>
+						</td>
+						<td align="center">
+							<div>100 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://clientservices.googleapis.com</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/plain</div>
+						</td>
+						<td align="center">
+							<div>100 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://clientservices.googleapis.com</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with method POST</div>
+						</td>
+						<td align="center">
+							<div>100 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://clientservices.googleapis.com</div>
+						</td>
+						<td>
+							<div>Count of total endpoints</div>
+						</td>
+						<td align="center">
+							<div>1   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>https://clientservices.googleapis.com</div>
+						</td>
+						<td>
+							<div>Percentage of slow responses</div>
+						</td>
+						<td align="center">
+							<div>100 %</div>
+						</td>
+						</tr>
+					
+					</tbody>
+				</table>
+			</section>
+		</section>
+
+		<section id="alerts" class="alerts">
+			<h2>Alerts</h2>
+			<ol>
+				
+				 
+				 
+				
+				
+				<li id="alerts--risk-2-confidence-3">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Medium</span>, <span>Confidence</span>=<span
+							class="confidence-level">High</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1:8000</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-0">Content Security Policy (CSP) Header Not Set</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/693.html">CWE-693</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks, including Cross Site Scripting (XSS) and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page — covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (670 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000/ HTTP/1.1
+Host: 127.0.0.1:8000
+Proxy-Connection: keep-alive
+sec-ch-ua: &quot;Google Chrome&quot;;v=&quot;159&quot;, &quot;Not/A)Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;159&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Language: en-GB,en-US;q=0.9,en;q=0.8
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (155 bytes)</summary>
+				
+				<pre><code>HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.10.1
+Date: Sun, 27 Dec 2026 15:03:54 GMT
+Content-type: text/html; charset=utf-8
+Content-Length: 535
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (535 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.01//EN&quot; &quot;http://www.w3.org/TR/html4/strict.dtd&quot;&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=utf-8&quot;&gt;
+&lt;title&gt;Directory listing for /&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Directory listing for /&lt;/h1&gt;
+&lt;hr&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;config/&quot;&gt;config/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;evidence/&quot;&gt;evidence/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;reports/&quot;&gt;reports/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;src/&quot;&gt;src/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;templates/&quot;&gt;templates/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;tests/&quot;&gt;tests/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Ensure that your web server, application server, load balancer, etc. is configured to set the Content-Security-Policy header.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-2-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Medium</span>, <span>Confidence</span>=<span
+							class="confidence-level">Medium</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1:8000</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-1">Missing Anti-clickjacking Header</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/1021.html">CWE-1021</a></span> 
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/11-Client-side_Testing/09-Testing_for_Clickjacking">WSTG-v42-CLNT-09</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The response does not protect against &#39;ClickJacking&#39; attacks. It should include either Content-Security-Policy with &#39;frame-ancestors&#39; directive or X-Frame-Options.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (670 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000/ HTTP/1.1
+Host: 127.0.0.1:8000
+Proxy-Connection: keep-alive
+sec-ch-ua: &quot;Google Chrome&quot;;v=&quot;159&quot;, &quot;Not/A)Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;159&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Language: en-GB,en-US;q=0.9,en;q=0.8
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (155 bytes)</summary>
+				
+				<pre><code>HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.10.1
+Date: Sun, 27 Dec 2026 15:03:54 GMT
+Content-type: text/html; charset=utf-8
+Content-Length: 535
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (535 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.01//EN&quot; &quot;http://www.w3.org/TR/html4/strict.dtd&quot;&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=utf-8&quot;&gt;
+&lt;title&gt;Directory listing for /&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Directory listing for /&lt;/h1&gt;
+&lt;hr&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;config/&quot;&gt;config/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;evidence/&quot;&gt;evidence/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;reports/&quot;&gt;reports/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;src/&quot;&gt;src/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;templates/&quot;&gt;templates/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;tests/&quot;&gt;tests/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>x-frame-options</code></pre></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Modern Web browsers support the Content-Security-Policy and X-Frame-Options HTTP headers. Ensure one of them is set on all web pages returned by your site/app.</p>
+
+<p>If you expect the page to be framed only by pages on your server (e.g. it&#39;s part of a FRAMESET) then you&#39;ll want to use SAMEORIGIN, otherwise if you never expect the page to be framed, you should use DENY. Alternatively consider implementing Content Security Policy&#39;s &quot;frame-ancestors&quot; directive.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+				 
+				
+				
+				<li id="alerts--risk-1-confidence-3">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Low</span>, <span>Confidence</span>=<span
+							class="confidence-level">High</span> <span>(2)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">https://clientservices.googleapis.com</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-3">Strict-Transport-Security Header Not Set</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">POST https://clientservices.googleapis.com/uma/v2</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/319.html">CWE-319</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>HTTP Strict Transport Security (HSTS) is a web security policy mechanism whereby a web server declares that complying user agents (such as a web browser) are to interact with it using only secure HTTPS connections (i.e. HTTP layered over TLS/SSL). HSTS is an IETF standards track protocol and is specified in RFC 6797.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (582 bytes)</summary>
+				
+				<pre><code>POST https://clientservices.googleapis.com/uma/v2 HTTP/1.1
+Host: clientservices.googleapis.com
+Connection: keep-alive
+Content-Length: 50660
+X-Chrome-UMA-Log-SHA1: 79572DA9FD592F81E1F132B2157AAB6D16026D32
+X-Chrome-UMA-Log-HMAC-SHA256: aeWm6n6Oy0An9T/LuBliFtuKSHPlqyPOwimIvDIofcI=
+X-Chrome-UMA-ReportingInfo: CAE=
+content-encoding: gzip
+Content-Type: application/vnd.chrome.uma
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: empty
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+
+</code></pre>
+				
+				
+			</details> <details class="request-body">
+				<summary>Request body (50660 bytes)</summary>
+				
+				<pre><code>	»+¨ZxÆV ¡Ù159.0.8154.113-64îÒ&quot;en-GB*
+
+Windows NT
+10.0.263002
+x86_64&quot;HP Laptop 15s-fq2xxx(08àBø´31.0.101.51862Google Inc. (Intel):_ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11-31.0.101.5186)MwÄCUîfCe   ?j
+GenuineIntelÁ   (   ªx86_64°Ê#
+HP87FEAMI&quot;HPQOEM - 1072009(J
+m#:^dÄ;`J
+Aò¶ºõJ
+·W³0®òÜJ
+ðô}ÊJ
+õvY£ê=òJ
+ÎôôG=J
+gp¨oæÞJ
+43¾¨oæÞJ
+©_¨oæÞJ
+Ëì¨oæÞJ
+VF+¨oæÞJ
+&amp;yüR¨oæÞJ
+6¼¨oæÞJ
+q¤¨oæÞJ
+Ü¿qÿ¨oæÞJ
+BÇ%¨oæÞJ
+ÝY!¨oæÞJ
+¤é0C¨oæÞJ
+ÕyÌç¨oæÞJ
+5k@¤ÖâWJ
+F¡@ÖâWJ
+?ø!Ýº,J
+jr¯¢H¾PZOêÍª êÍª&quot;
+160.0.8193.0ºÌª   ( *#
+159.0.8154.113 êÍª  (53*LÆbCHBFj 8@îÒÅºW/v%    ( ºqìzµ%+©¸(ÂF1.20261214.2    %Ù_Â00.0.0.0    %    Â0.0.0.0    %    Â0.0.0.0    %    Â0.0.0.0    %    ÂB0.0.0.0    %    Â
+0.0.0.0    %    Â20.0.0.0    %    Â)0.0.0.0    %    Â30.0.0.0    %    Â0.0.0.0    %    Â&gt;0.0.0.0    %    ÂG0.0.0.0    %    Â/1.0.7.1652906823    %    Â0.0.0.0    %    Â0.0.0.0    %    Â0.0.0.0    %    Â4.10.3112.0    %    Â0.0.0.0    %    Ê  (0 8 @P X ` hx   Ê   ( 0 8 @ P X ` h x   øû5ÿÿÿÿÿÿÿÿÿ$45148744-6963-45b7-8ff6-5e719f4e36a6¨¢&amp;²hd9Ò7â­~Å *~È°lØÀ-±îj-L´TTòcw}yKªiçl5boÙAaûðpMtÜèÚSç9Ý¢-¼cëmÝq!÷Ïh3³4ÙS¾Ï«b¢)¸ÿLó]ñæ[Ø#õèt[ú4CTNI600.7.45.2411&quot;TGL             22.0, 0, 1.38
+&quot;	©àª&gt;BÆí£&quot;	ß¾ë{/µÉí£&quot;	¨HH£¨jèÉí£&quot;	ÌÙdok`&#39;Êí£&quot;	m3­s¥°Ëí£&quot;	m3­s¥°Ëí£&quot;	m3­s¥°Ðí£&quot;	m3­s¥°Ñí£2	JÊ¾µZí 2	-ß¨ä)¦ 2	Ü 9àû 2	róRìàÇ2	Àæ°ýR `2	CÊiÁÏOÎ\2	Ä&gt;Á}g2	HÌúGZCj2	ú`=P¡ú 2Z	¬wÚÑÔ±í      
+	   %ÔÀÿ2	. %µB2	4÷¾Åû2	£áóým?2	Ð=õÆì2	NîàFü2	H}­ö2	sÉ,ºT^2	[S &amp;¨§42	v	_]§&quot;?2	¹§¼-Íß2	½ßZ®Æé2	nvæ¿2	æ{p­¸µï2	CJÂ*h2	çÒAC²Ñx2	I7&lt;¤ÍÍ2	SÜJéÆ2	q,à¶Æê2	kH8çdßØ2	U­¢lgt2	Õ§ñÈ(;2	û£(ì	+,2	BHAw
+°	2	½òé¡S¦2	¼gÞ;2	Ü*î
+1»s2	&gt;U¬Ý]2	×(M¶áWâ2	ì­± Èó2	æîÁç{öòE2	à¼&quot;½2	÷GR¬6¾2	9n~Ên2	²wm^µ{2	^1`ð÷2	¼àÄÁÉòÍ­2	F oGEH2	þ\²uÑ¾«2	»ÏM?²D2	Êo¸	2	J¤ÆNb©2	=þ()Ãù)2	~ÚýO:¨2	[&amp;tØÖÒ®2	ÇCC*´	J2	¼¬Asû\2	CpfÓÎê³2	»NøÜ©õ2	SRÝøw 2	5Ö#]« 2	vËJª 2	ê;Üëå¥ 2	|]àÕd 2	içèPl¶ 2	òÀõ&quot;¨ÇJ 2	ÿæÏ% 2	ÞÜM^Ë[2	5.ÓhdÐM2	^cµ
+1]Í2	é¯:}f 2	¹H!	/[T2	jçÚ(2	Ù&gt;	ÐÇ£ I2	(KÇÀIÁç¦2	Y=
+y;Ñ&gt;2	Z§óyCI 2	yø3¢âµt2	¢×rÞp.2	Àv
+ãPõ+2	&lt;)Å
+ êº2	Z©«h²á2	©NT+2	Ï¸4¡Fd2	W¿0Ù¤«2	åï·=2	4pQ/2	ð%ý¾A	Ü2	tÆ òÀK2	*°.iSÓcãët	§©où2	ª±¾þÿÿÿ­âÿÿÿÿ2	ÞöOÙÖ«&gt;º¨ÿª2	ü&gt;_ø8v4ýLJ»V2	õzWY§iÏz	§©où2	æñú&gt;²ÐÚª©2q	.ÊH?Ù®ö ö	Êµ¿J»VödÃ °»¨ÿªÚ
+åþEÉÙQ §©où 2^	õïôÚ¨Ø¥+ 2:k}»ð®¤Àó&#39;É.J»V Ú2M	5Üç;^NðÄ®öö	Ê¿J»VÃ °»åþEÉÙQ	§©où25	i2ÓX/àÀ7 \k}ªÆçÉ.®62O	-±øßàÄÁÈ®ö¿»Vöd¨ÿªÚåþEÉÙQ	§©où29	+CÉ9?ÒýÙ+2ð® ¤ÀJ»V Ú2P	^ÞåÚ\&amp;à/  	
+ )/5dr¬+­12	cïøÉ2	T¢ÐLxä
+2	Úªæ}^Eµ(2J	Þ×kÂÂÑ/  	
+)/5dr¬+­12P	T¤|à 8  	  )/Xdr¨¿Ù­1828	oÕd¼7 Xdr¨¿Ù­182&#39;	CAâÚÎád  	)/2	1im£¶2	ä6éää=ç©2	i`º(j2	|&#39;Ìd½, 2	àF¼Yª&gt;é 2	ºìVOJ*» 2	cÆz;õ* 2	|vÙ&#39;þq 2	Ôouæð§?¹2	4ìÍvð@2	 çûÒ¢è2	}^r×´RÊË2H	n Á°ßü7Li§ Øâ:ÑPª×àªûÒçÿ2 	8}©áÚê½Ë 29	Äþ Ì     râ2	­ ØÕ£Øâ2	O¯`Æÿ+ò):2	oíN2	Ö×ß3¾82	o!Ù2=¨2W	ÃÆç+©  $  
+      7Li2	´Ë^EJöNê2	¡&#39;&amp;Ñ÷pÔ
+2	2&quot;Lü~ý 2	Ó&quot;y ê 2	Öz½Ìç
+ 2¡	Ê!AÇI¥¢ ( 7 L i  Ë    ð  § Ø â:ÑP ïo  ª×àª¿2;	¶q8rÔvQ¦ (7Li§ïo25	gx½Uj²âË ð ª×2	³n{LqN&quot;&quot;20	¥QüÛùÐïÖîïoàª¿ûÒçÿ2	
+M¾Z2I	»Ìô¹ A| ý) LiËò)¿¿È Æº,2	¥¯±¶×Ë]V2	ÖÙ¡$ &#39; 2J	¬q9§ê{ô,   
+   
+«Ã¹Ýæ#Ú&amp;2	6ç0,R®BÔ &#39;	 2	Û^2,Ù$®ù 
+   &quot;% (+. 26 DJPV ¼Ë ÛíÃÝ ù¹Ý®Áú¸ûåÀ	£
+þ æ#Ú&amp;Nÿÿÿÿ 2	vÛy2Øc [2	Þ¦Y£2	[ Ñë½:ÇÇö2	Ja/\à2	´ ~éj¼´ÉÇö2	ÊlN;2	=Ê]×C[?&lt;D2	&#39;&lt;¶w¡&quot;%2	 Í²¥èüºDAV2	DJZOl»2	¤_8þR@PE7L2	É¨¯/1)QÔ2	we@a·¼®ÀªÆ2	bÞ¹³JòaÄÃÈ2	âUÈ=:D2	5WÓJ\Ðlô§2	w_¯îÓgv   2	âÈI§¾Æ2*	&lt;Ja  ¾â ¾ú 2*	I5Y²y¸x  ¾â ¾ú 2	½l#^Ò*ß2	·&#39;
+ô£L·Á2	¢1øM2	KµßN¡x2	Ô9!µnÙáT2	ódæsÜò¿¿2	g5CHU2	BÍ3æÃDQ2	Sß)úáy­æîûÒ2	ÆÜv¹âmì2	ºþ(­
+ûÒçÿ2H	0D&lt;ÓiÍêiË   ðò)
+ª×àª 27	¹³ÆÜÂqï¼§Øâª×àª¿ûÒçÿ2	ÒÌqÃ:u2	ë¾¼ÐÞ2	UfÌßL}ÓYP   2	·µ&lt;&#39;´O¼  2	Ä Z¢Ì 2	kÄ&gt;Lý   2	ÂÑó3¯ 2	ñ³¯J×D 2	Èï±#|Ëx» 2	¨ÖHSoH\æ 2	 ³àË+=íP   2	þS÷ 2	à~¥8þíª×àª2	&amp;;=i)þíª×àª2	~³æÉmì!ò)2	GeOj!ò)2		W¸*mÒ!ò)2	ÐÅÃàO-Ê!ò)2	Ál+Zàª×2	e²´23ð2	JK9¨[ßN2	=íxÈï2	]ÐÅæ÷N¹â25	\ÔuE&#39;~ÒìË ð §ª×2#	\9£Y£ÖøA   &quot; 2	áO»(uB 2	ÉQ~OáfP  ,2#	v\|È¬9Ú8    &quot;(2t	­ÚÄ+Á;Ûç	     
+  &quot;(0 9DQ`r¾â¾ú2	5QPãåWú4 92	_ßà?pc¨À 2x	1D%hÝwÞ¼	     
+  &quot;(0 9DQ`r¾â¾ú2k	ipýûÁü°         ( 09D r ¾ 2	(}·S|;@&quot;ÇØâª×2	MÕYO&#39;&quot;(2&#39;	@&quot;ÑÙs-û¹Ëò)ª×àª2%	/[nSÇeØâª×àª2$	ÒpÑðÅ&amp;Ë§â2	5&quot;ò¸G2	zz	£ò.&lt;Ùïo2	@¥vaûà 82L	÷SM÷Ê|Î£ 
+  1= w º É ¼Ì 2	øø:fNÜ?2T	F(ý@ñqî{®É­¯Ç³µ£ ÷ó è$ «)¤/2	©´(ÈXx2	å[ÿM+·32&lt;	gÜmhiÐ^5Éª³µ
+
+¢¥)2&lt;	ÆfAn	^5Éª³µ
+
+¢¥)2	¿´ Ïx»õ? 2	.06 2	|+ç	Ì&#39;å³ÿ2	N}vÜ&#39;¬		2	Ýï ¦YPÎ 2		¬×2	^XkW{ 2	üSÒ$a2	æY®ßgNx2	:FCÎñØ;2	1ÞW\zc®Ü2	}B¦ÊôG2	qüãó:«Õ2	¤]¦öüãx*&#39;É.2	Vá(ï2	
+©JûXo2	ú¼FçÙ2	µÑþ¥n»2	ààê Ûübm2	É=â8~êþ[2	YÀâ«Ó¥2	WcúM%µ2	ÆFômA!!%2	ÁC&gt;uH!Ì!!%2	º÷Æö\2	&#39;]m¡Q 
+ 	2	Tÿ	Êºe 2	¾e³í7 2	rÊSIòÁ  2	¤*(¨í	 2	5ÞÜîr5   2	ÎÔúkÞçÃ2	­T3Ï¼2	§â¨¼2	MTM:Ë¢  2	Cô!¤EÜ  2	y)Ûü#¶ 2	ç*¬¼Ø  2	éZ(3è~t½ 2#	=êzpãH¤¿; 2	 çþþ_¤¦2!	v{{oÂÕ)2	_ç¡@·2)	7IPl,Êâ¾¦î	öÅ2	ÝªMé\pº 2	ÑÌeí¶+ 2!	r ¡î1Có)2	OFLÉÂ &amp; 2	äÉD °£ 2%	r§5±I
+1=2!	à8¿½ygY 
+=L2 	#â! öb.-7IT2	ô8ØYw:2	Y$¢Òê2	Ý¹&lt;Ð:2	»2V»L2	£ J5Rs 2O	ºJ©¾¹ïÚÆÿÿÿÿàÔæ±øÿÿÿÿûÍ¦Òùÿÿÿÿ 
+ÅÓÃúÿÿÿÿ¬ó ½¥à 2D	rjJ÷.l6% # / @ Wv  Ù¦¤#2	çXJíúq2	ÍîÂa¾ 2	2[Êï&gt;­°û	 2	xFuM¥õñM 2	$;èR² 2	PôJ 2	&amp;ºC2	¯áòÉð02	v_,Ñ W2	½?Ïk´o 
+2	AëT¦õ¬ 2	¼ºK::C2	{P¶¨©2	
+&gt;É`2	z¸ÁY2	Þ¯KÐ+Â2	&gt;ËÆê·G4 2%	må¶Uó9   2	Ó?°²PúÌ 2%	jØü»-Ì9   2	ÇÊÓîz{2	vZ&gt;Lálã2	-ha}0k2	5Öhò»Ð¹¡Ö2#	áü®fAÎÒ  2	íó%§¹Â( 7L i   Ë  	 	 
+ð  §Øâ  ò): ïoª×àª¿¿2[	Ð¤hÃ¨ôÚa   5 &quot; 	 &quot;(¬¡	Nÿÿÿÿ2	ø)°c 2	Æd£j 22	i×Ñ ª-þ;  c	  Rc e 
+22	[_õ¨  c	  Rc e 
+2I	ã]!àM¥Ô	ÙÔ a6ËLÉl
+Çíñ 
+Î±æ 
+öî7O 2!	ï´­P¯×çê á¶½â 2X	gI&gt;ëÐ
+)`»  8  
+   Ùø2(	 ôFQ²=ýL   p 2	^yb[Ò&#39;ß&lt; Í  ê Ò Ð é 	£ 
+à ñØ¦ñÕ&amp;ñ. í8øD
+Ú´Û ×Â
+Ðÿÿÿÿ2£	Ì9Jôu°»Cê 
+Ò Ð é £ 
+  à ñØ ¦ñÕ&amp; ñ.í8øD ÌS®e
+Ú´Û ×Â
+Ðÿÿÿÿ2^	%ùoy¶BÒÂH W $i    » 
+ã  Íê¦ñÌS®e2	ÙCä¾ 2w	¿ÒþøìuW» ã  Í  ê Ò Ð é£ 
+ à ñØ×Â2	õ[vMO¹@Ü » ã + Í  ê ÒÐé£ 
+ à ñØ ñÕ&amp;ñ.í8øD ÌS®eÚ´2g	¼Ø§MÓeêm  2 # ! ( 1; H W i   »ãøDÌS2t	ºUó¿À_üÙè- 
+     
+ ! ( 1 ; HW »ã
+Ðÿÿÿÿ2²	ò&lt;¢r^E¿ìÖ  c
+ !( 1;H Wi » Í ê ÒÐéñØ¦ñÕ&amp;ñ.í8Ú´Û×Â2Ø	ÀêØÆ.äñÅ¿4
+  
+  
+  
+! ( 1 ; H W i   » ãÍ ê ÒÐé£ñØ¦ñÕ&amp;ñ.í8Ú´Û×Â
+Ðÿÿÿÿ2	µ¬	íË¨fP 2!	BàëÒ&#39;E  (2		CoAýµÿ2	³1ÞÓV6I2	kI®êåF2	¢Û¸ 2N	:Å`ØWøt¢ % &lt;1 /A V q ÔÀ Î¤_¿}2	#&amp;éy[&amp;| 2	yY@w_Õ
+2&quot;	oß¨sÀ2&gt;°°º2	L¼UtÏtU 2	Ì±ù&amp;`Y 20	7Ás*·%µ
+ 	 ÿÃ
+2	j/åíÅ²H2	èêè4ò 2	ÝMé®2	ÿÇ8¦Mz!2	yìãëÂ) 2	MÛ·(ó&gt;2	jm¾£ÚG2	YTt&quot;6þíü2	klôVK2	&gt;0\å2	¬Üx·¨ø2	zù;¹Aª[2	ôç}v=bÿw2	]´v³9ät&lt;2	Lï,¹Ñb?2	Í4¼½#2	k#¸aliY2	¸7äGå½§2	zÙùcùKr2	wç¤8IT2	úR®Ð@b,G2	TÄ!ôåÞ2	&gt;¦Q*øE¡2	Ú{Â-¡ó2	áæpÌÐVK2	ÿA¬òüÀ2	nwMD=´	2	D«ãnI2	~xèE\2	uJ;T&lt;!2	Q¸-ÍýSì2	ÝÞ¦ê{»2	Ö-AAéÆ°2	7IqVð­¨2	Ó¬Ã8w!2	`«5v)2	Â7XÛêb2	mþ¼åÄÚ2	8$òT3ïÒ®2	°ÓQA?r2	1¶b[ìÏX2	ÊjtSªÖÙ2	¶ò,ìiÀ2	ß»0É`x&lt;2	 7ºcxå2	sIV&#39;à2	ôº¸ué2	¯ØE3Õñ&quot;2	LD ¬aIv2	;Nhí`2	ünhI;x³2	½K#ø 2	Çç¸Á©2	Áh]\¨Û2	;Ùìå¤2	®óqÍ6c2	ÄâzÅs2	»¼,ÑnnGð2	_¤ôyi}2	¢&quot;ÛH}Ë2	Ú´-&#39;2	B¦\J=2	¢
+ÁÛ¦Y-2	ðA;£&gt;JH2	0g©0OÈ´k2	$bF%*2	Ð¶5ýzñ.2	íé&lt;­/&quot;+2	Nj6ö2	òÇªÛ/2	^Ã¡ëýW2	¡Ôø#ïÈ62	f&#39;¹ËsÝ£C2	}MÂ&amp;Ñ¨¼2	}¸&gt;1¸2	÷](.2	 è£Y3j2	~Iñ±Ú42	ó¶ñ72	dþïjÂï«2	\hÕ &quot;è2	RNòDµCM2	QçÛÈÚ´g2	5ÝxËS¥ëí2	íþ&gt;ÉFBé2	\H±2	°tU¶ù,2	X¦9JU¤2	?É_¼6iE2	ÔÐµlû2	¡|¿! Ts2	£ëeeÉÂ%2	kÄD:Û+2	ØHì ©ú2	¯.%Î*þ¸2	Èvce Ï2	Ø`P g72	ñÇx¨o½û2	g¼«Ã|¹2	}^º
+¥2	*­âÙ2	=Ýwf=¶2	¯ Dr¡Êóè2	ù:lFYè2	
+4½d2	`Ø÷.D¿2	yQÎp`d2	¯w~ÏlÖ·2	åßV
+Í2	ÛÑì8«IK&gt;2	Â_&#39;iA1j2	fð¦I%zAÀ2	Ì·a!¸2	×¼oC
+rÝ©2	yÞ¬Ë2	¾ðþGä7F2	¿Õ?YÒB¦N2	8¦1Y2²ñ2	Æ¼|#2	7YÜÃüV2	þFÿ)Ü2	kw°ù2	Ú×¥ ÆH2	5¢Bõ¸?øo2	6MÄaV2	yÀõrÁ±!2	ùOËT1
+¬2	Ee4VY½Øc2	îªd=DF&lt;2	_.E2	úSoÅ2	nû
+^×ãU 2	@ 8ãéî2	ÀÌPdµ*&gt;2	V®S2	I¹	Ï~22	²qÚÃæ2	I t4«2	-?}ÑàÌi2	[Â×^g¶52	]ó¢Å_z2	Õ½Y¶á2	ÁeÄLFI2	ËÕü¹±½~2	·&gt;A}Ø¯» 2	mUÅ-ó[üå2	jÏ!úv&#39;=9D2	K­¦÷-Äî= 9D2	²ÃÖ¹J	X¶«Ù2	«ÿ?+=2&gt;2		edó;¬íq2	ëh-¸ü2	dbyD|á	 	2	ñIÞG²&gt;	 	2	UZ¸_r×Ò2£	8F¨©ýÂÇ 2 ÿîý µ£Ö
+áß&amp;1 ¡?ÉQi Òô®
+¤î ¹
+¼¯Ç0ñõ=þá
+»«áÜ­âÿÿÿÿ2=	/µá#XCoãÏÔÀ Î  ÿ Ã
+ î 2	µBHH²2	§lm|²¡Û2	¾ñq^2	Ì[ÁDß32	ÛýNGF&gt;æÁ¼®úÿÿÿ»ÈâøÿÿÿÿÝ½ñ¿øÿÿÿÿ  ìùÿÿÿÿ çþæøúÿÿÿÿ ¸Ñ®ûÿÿÿÿÂò­Ðûÿÿÿÿ·ð§üÿÿÿÿ×üÿÿÿÿæ¾ÉôüÿÿÿÿÃÍ¿Ýýÿÿÿÿ Ðàýÿÿÿÿ ¸îûþÿÿÿÿ ÷íüþÿÿÿÿ §ïò ïí¼Úåñ¶¹ôõãìÛú ÐÌ2û	Ê}ÎþÿSiúí¾ÓþÿÿÿÕùõ¨øÿÿÿÿÝ½ñ¿øÿÿÿÿ  ìùÿÿÿÿáÉúÿÿÿÿçþæøúÿÿÿÿ àØ°ýûÿÿÿÿ·ð§üÿÿÿÿ ×üÿÿÿÿ ÊÄßýÿÿÿÿÐàýÿÿÿÿ ÚØÕ¤þÿÿÿÿ ¸îûþÿÿÿÿ÷íüþÿÿÿÿ ¿µ ïí ±îµ ù·Ð ôõã2	d`ð#b³§² 2	LõW%í|2	¥;®åfOÃ 2O	6~àh7]ÐÌ¨þÿ¯ìÖÞ
+ÑæË Æ®ª+ ¤¤@¯_ÿÿÿÿ2	eUÉÀ$ 	2B	môó½U&lt;´¯ 
+ 		 	 	 	 	 	 	 
+2B	,L	øï¯ 
+ 		 	 	 	 	 	 	 
+2	±óç2J	Úþ¢ðLV¸·lt©¶ö·øÎ¨Ûóð2	IgÁb2	ÌHèwv2	× i¼U[2	sLÆ¤^2	³lg«K£Æã)Ë#,2	lÚ@H^z2	¦£Ï&gt;xÆ2	 YèÉ 	2	Ðc)rýý-Z 	2	¤íÑ}g	 	2	GU]Üz[¡
+ 
+2	Ó_SÕwX± è 	2	,úÍ5 è 
+2	ý)6Ù@ 	2	o¸êk 	2	b%?L2%+	 	2	m\W&quot;¥l¸ì- 	2F	7ïdËqöÀq¸·Xx£Þ®ø¬Ö »î°Ä2	õ]BwrÝIe  	 .2	ÚoR´2	Ç±Õ2	YKiÎý¶Z2	Í!ñi
+2_o2	_Rì×wk2	ínÙ¨6ý¥2	ýÎÛ-Y×8  
+ 
+2	Þm!J*Uâ 	2	¶|6O]&lt; 2	0]³¥2	Ûóô8ª2	Ü@tô2	¢Kã`Ü 2	è	5&quot;Nð2	qQÍ§z+`é2	Ú;ElhEÌO2	ÃK¡Û=÷ 2	Å­Èý|k«2	ãó!Ç2	ÇøRþ[2	õÇ¦ÃÞ±Pj 	2	Âwt 	2	ýO®®Ê 	2	¢GbîVpÞ 	2	@AÒ¥_ 	2	gåÕY:Ø2	ÐX7	 	2	&amp;@çí×P8	 	2	×&#39;/%Ñ&quot;0P 2	­`£#©pN2	µ,uý 2	M}Ê¦ J¨ 2	2w§PÔ³Å2	koð4Î2	Ê+9L2	ú*2Ï`Ö2	Û* %e2	3g¥´ØæÀÈÿ2	Ðþ^´eÿÂ`2	Iìí´]¡µ2	àêTs&amp;¯;ô2	^jøÐ×332	Cöôõ6Æ`2	Ø&amp;Wë;µ&quot;2	weQ½ î2	ßLéöS5 2	(Ü/û*2	H2 ÿÁ2	kñc~uþ2	[æef\#º2	Ê=¾ý|X2	×åÛ,u{2	ä$r{)Æ2	aq:¿(2	h×ËïäbËa2	¨ýÀºõ|2	ägÓÂ,¸u?2	:ùàÞlåz2	µT§ðÊ2	®mÞ^2	:eÉjZî
+ç	2	¿¸1ýÝ î
+ç	2	pj?økÓ2	=ÿ}k7¹ 2	ëP¾äL 2	ýÕ [ïØê 2	ÂZñ3í¡2	Ze H,õ¶Éí¡2	Aõaõ/ï2	APpÍ&amp;2	í?];Y²n2	×á-WMä2	0,ûio©F 2	_&amp;¬¢ûû2	Ä#wâî2	{©6Þ zØ2	³\çÏK52	«rÌ¡J2	&lt;¬ÍÔ 2	Êâ³ÌA0 2	eêðv_´Í
+2	È8d	2	â~µ{É7s2	9àÃ¾SL2	YÏ§¹å|ÆÜ Þ2	·ë2õBâ/þø¶2	á³©ÑP.¸Í¢] ´W¦åi2	8&quot;}&quot;ÿø\ó¢] ´W¦åi2	6×?N®0ÆÜ Þ2	X 0q+O2	§Tnlñ¿ t2	RKPCFÞùÀ¿ t2	8ÁË 2	ÂdrÐ/ 2	gÉÙ1%02	:´ÖA 2	{Et+ªÑ÷t2(		ÓÅîÎÆ  
+¾ú 2	½éÔô® 
+2	©^ÐF¬wß2	Sb	@WêÝ2	­grÂmÄd 2	¹Ã²ø°}¹ 2	Ü ¢§@W   2	Ïãµ!¡ 2	*×­BÐ 2	-Ù¡PóÚp&quot;(DQ2	ìê&quot;®þ/p&quot;(DQ2	¬K±Zù´ÛÐ2	ÐúyÝ7ÇS2	VQ)ó&lt;Î2	0~GÙiFy2	É ì&quot;&quot;(2	~D_§Mï9&quot;&quot;(2	}@¡Pgf2	Xìû¯&#39;·2	û¯ûÙJ%2	E©ÐöõÅ2	*cÞà2	fálöWW2	W¿ø0+l2	ÿìù·±2	j·Ó9¸Y2	óçÊü2FB2	ñv«ñÉb2	¬­ô/c2	&#39;u¤ì!¨s2	}qL^ªW2	ßúdÚEI]2	§úÍ7¸D2	°äV³^IÏ2	F9sWö&quot;Ð2	z:&amp;~¨mt2	,¹5xÊu¢ë2	%§Ä2	ÆÇPÏ[	2	8vX&lt;E!ò2	U×øåacð2	ë±vø2	#ê4Û ù¥n 2	Òx²ÓÓÛÂðn 2	mØB}&#39;nS 2	öh¯Ó¢T 2	bÓtÒ.3] 2	¨m/¹h¤ã 2	·ElùqT 2	9ý«Ý¯°ô 2	uOF¿èÖ2	9ÖP¦æÇk2	,Î|Ræüó2	.ËlK=é2	×,±Bw¶o2	ºGô^@2	ºF/Ì¤¡ø2	0C Ï×4#å#´2	&#39;§§¥Ëò2	?ÿ¬¤
+ìë 2	&quot;~ìoiú2	!ä¥,4:_2	¼å^Cà¥µ	¦î	2	ÎøbÑ³s2	ºØ9h=Ä2	®³`­Eìí2	j¼]¶êo12	ÕÔ´»Z2	óÊèq§2	ÔÕî¹2	xnÅm2	|õWÛAa2	A82Yf2	MJ~ÇÐA2	^AòæÏ) -2	8£#¶t -2	A&gt;ÿM³ú«­ -2	¦hBVÿ² -2	7]!­$42	Õq^µàt[L2	äêq9±U2E	ÑÔ0z|iÆr1A Ô À Î ÿ Ã
+î  2G	8ö_(ûgrO%1 AV ÔÀ Î Ã
+î 2	ù©èT4w2	ßÇôZ-°2	r³Oùa²¶$ è *2]	ÛJ&amp;¿Í¥à   Õ Ú) ÷6 ¬H ¤_ ¿}¤¥ØÙÛ
+Ðù®ñ 2	9ëõ_ª2	tH!ua2	ôy*çÝn2	PL×ý&lt;&lt;eÀ2	Íì??V7å2	B(ÞÛó~K2	,óÿkmñ\22	=ÒÄ»	2	u!Ù^Ôc=2	ÓÈèA:÷ø   2	=´ ìO 2	ãçò1íÝþ2U	ÍZªÎ³ñ©_ J   
+( 7 L i Ë:ÑP2	1+ PLi2	$2&quot;þ]2	@mÛXgh2	dv^°;Õ®2	éØCP&#39;(a2	GÕoñ!ämA2	1)§|þDÏÛéëôý¯±³¶ÄÈÏÑà÷ÿ2	:ãÞ½r´2	IôÁä¯Ê- 24	ºÂ÷*Ê74B­ý¼ 27	Ë8ÈîFÿ@þ;&quot;(09Q`r¾â®áþ 2&lt;	Çn]7ÈP&quot;(09Q`r¾âÔ®áþ 27	STàÄ;&quot;(09Q`r¾â®áþ 2	¸¨g)¸   2&amp;	±Ôù	´(09 ¾¾2	;§¤·]`¹	
+2	æÈ¸Æ»Ä°	©	¤
+2	¬ðÃÆ­¦ø+&#39;É.2	ÙîÜ¬,p2	$F¿I&lt; 2	wb7×÷.æË2	§².q½  2	4þÉ..¢2	@®ÈM 2	Ñ6R-±2Ñ	h8ÎÆàÅ]-DMd r ¨¿ Ù ÷ 
+À 
+ì  ×  â ·   	«»8þ?¼^Ék èë´õÍ¼êÁìÆÐïûÄÌ2	¿ÀÃík}32	ôOêÕÀ 2	Wã5( 2	?=6»¶§ 
+ 2	JÚQ÷±4 
+ 2	û®®T%2	[ñ2Þó¿a%2	&lt;(Ã!b9%2	#¸&#39;5ÃY%2	àßáÁ%íï!2	ìfÆ²+&#39;1!2	5¬ú1à9 â¾2	^m\*· â¾2	UÝo5; â¾2	_ÀrY  â¾2	í«ø
+ â¾2	)£ËjZ© &quot;2	BK ÖL_ÙF #2	Ûÿ¥a72	µÔúücÎB B2B	]Xy
+æÕÚæ #/Wv  Ù¼
+  &amp;¤#æ/2	ãViÇ+ 2v	©*ñ»wÿÚÀt  
+ 	   # / @ Wv ÙÝ¼
+  ¤#æ/2!	rú3 å)ÜëÈÖ¡ 
+ÚÐ§ 2	Pr °¹2	Úå×0§¥
+ý2	ñ.ætî5¹2	û9Z85zc2	&quot;&amp;çBÏ2	8(à&amp;Â2	2Þ¦\G52	&lt;ýîðÍÐ2	Y8BX2	àÃo·ÿ2	½9prâã2	Hã®«ØÀr2	òà&amp;1	2	î	®tl2	 §^ÿÖ	2	bÒ5Öà2	ã¹étÐ=(c2	«ÇÀ\³2	Ì_ª?qE~2	èºy1ìÌ|2	ï$?Cz°2	Y;lot2	gêÚ[.
+2	JUý9ÏY2	åw¸­%¯õ÷2	up¶ÜQã§2	t&amp;ª¶×¸I&quot;2	q8~A)Rïþ2	sµõQÏ6«2	&amp;K8ò2	ÿ3Pg%Ri2	ý÷ó¶~û2	­GkbH82	6è.Q£M2	ÎtgÌ^ q2	êåíúï2	0õÅöÞÉ2	Ñ\SEö 2	[2O1	^2	\8¶\Bìî2	&quot;wÃqå!2	Ú,5@âw2	Ý©$JàÅ2	z?¢?ÎNô2#	JÚúP áæ¨áäøÿÿÿÿ´Ô°²üÿÿÿÿ 2	GÛv2	å^Z¬&#39;2	=¢í{TE2	~}~ýþ2	Dq*ç~wØU2	,øÌãc[ 2f	.Yáà8ò Ô À Î  ÿ Ã
+ î  Ú)÷6¬H ØÙÛ2P	Á¨-Ðcá·ÕÚ) ÷6 ¬H ¤_	¿}¤¥ ØÙÛÐù®ñ2	¨ZPÿ²»ê$2	.ïB!ïéí 2 	Ó&quot;Uó§úÕ¥ 	Ã ç   Å  È ö¨ì	 Õ é°³ý &amp;-Ì5¾?K YÃi	}ÿÿÿÿ2	ÏmjG^rÞ 2a	ÚÁå³÷§.&lt;N eeûº÷
+  ¯ê( Zu å¼Ä ç	Úá2	ÃVuW -2	[·Î*ü&lt; -2	Â¶Seö°À 2	Ýºú#BdÍ 2	%GðÑÓÁj 2	D`51sbç 2	U¥hÃh5ßÉ 2	 3¸Õ{ 2	mN½ÙßÆ 2	 +Ñ o- 2	Qé4ÛÒ&#39; 2	ÖÃàB~ 2	à7C­b¡A 2	wû·°\¥ûÅ 2	ãÈd°ÿ¿j 2	&quot;kN	h2	éä]Z&#39;µH2	![R´ 2	I3^ ï2	í0¤¥«µ2	 :D É2	_~brÍQ|ã 2	SýdÉ 22	×*Ä {ÞÀ¡Àè¸·øÿÿÿÿ ÇÐô ß´ 2	×&#39;¦2O@  2	LK¸cðrÀ2	¡õ)qÆÉ2	J¿3QpIÈ 2	¥3L&amp;&amp;&#39;; 2	 XCUh4x 2	ß,$ª 2	@i¬Û=â+ü 2	«R6Ù_à\ 2	.½v6m2	×aþpÙøhÐ 2	Gú$`vð¡2	s4[C6Éª2	ï/üäJ4O 2	ªjéè¡EMp`r2	¾LKÕaö 2	}µÙkÁ 2	ö@v©2&gt;Ó¹åÿ	ïo 	2	òL:£vM%Ñ 2	¯¨/	õv_ 2	Òq2 2	s}²%Q 2	Û¿&amp;gDÿr 22	Ö·kcíÑ@U]»ñ²ÿÿÕ&amp;¨*22	M }ßÑ@U]»ñ²ÿÿÕ&amp;¨*2	ÐÞT³³ú 2%	6¿áÔ®mP
+&quot;2%	;ØÐ{:ÅWÌP
+&quot;2%	­hOéxrP
+&quot;2	ê74 2	±prË2	§Ì Oó%  2	Á¸ª{®2	ë[ÛÀ¥ÙÍ2	ö%QàaÚÞQ
+À=ÿÿÿÿ2	r&lt;ÛqËÈ2	¨²Õ&lt;¬}2	 Ê82	FeÕCÍï« 2	Ó¡ã F
+I2	_¡¶Ï|BÍ
+î	Ü2	åR?þñqe 2	©(Ñ;Ã- 2	¹pñ¯¯E` 2	?&#39;(-Ý 2	«uÞvò2	÷1¹u2	¨9Ü0â¾H2	&quot;~yÕ,ó2	PðÎ´]Ê¡ 2	kãúØJ
+ 2	a]ÉÉ#´,2	Tq@2ð§2	8,V-é 2	Îàà9@ò2	&#39;¹´6&gt;»q2	âù&lt;Ô[½ 2	æC5¹U 2	ÃF8¹2	c*Ô G 2	1øO×£ 2	ôFw ß 2	*.âÈÅT 2	øÝÆrØ|J 2	ÙéââGö 2	î¬¨:çö] 2	bm´(í¬l 2	Fc!tx»2	lX8d95 2	ÝènIWëq 
+2	 .&amp;hÃ¾2	Ø*§Ìÿ 2	ÁD¬ 2	iaèánÝ¼
+2	¯éïôÂï 2)	D¦9½¡ïè# Q`rþ &#39;2a	#cÊZÜ£ÉÄ;   &quot;D Q`r¾ùðÜöþ &#39;2	ÓGÝ÷u¨üZùð2.	¿xAà= &quot;¾2	0|[ã5X{À DQ 2	¦¾^ÆõÏÎDQÜö2	ùmÜugý%2	¨t²¤^ç; 2	jÑR¢EéÀ e  2	BZ¾FüV2	¶_ÉÎc¡Û&lt;2	j?1±Ãv¶2	´VJ¶Ha2	7|k[D&quot;2	Äö.©ÍáW2	{Øíþ	Nÿÿÿÿ2	x¢ò^w	 2	÷ý#) 2	ê¼E*î¤J 2	 ôpÌA@%2	NfÞz·2	Þ
+õ:P$2	ìøsh}Ò¼Bõ:D2	ãÄ©#5&#39;k9¼Bõ:D2	X©oúfÜ¥Ëõ2	lqúA?ºMv¥Ëõ2	» Õ½I32	¼õU¤ÌZ2	t¨å´¼Bõ:D2	¯¶,aÜ¼Bõ:D2	\rë Æ¼Bõ:D2	Ü$
+Ø&quot;Y¼Bõ:D2	3=®ýzg¬2	J(è¢Ìi 2	Ðµ&amp;mÆ 2	ñÈÞ´z{2	i3&amp;báËD2	íµ;t]÷f\2	Ù³Åh÷ÏõÅÔ2	ÏòCrÔG2	ßüoqå2	J©&#39;(¤@P2	Ä&quot;7ÄÃrN= 2	*	-ãy2	äN%ÎµÝ§þîÊïÊ2	¥nI°&gt;Û2	Ëõ
+¾6ªÈP 2	ÞÁ¦ÕgîÊïÊ2	c­\B1­ 2	!ÀUý)É 2	ÌsVÜ(R&lt;2	xñg¦bD 02	ôÊd¹6{&#39;¤#æ/2	RØ
+±MJ 2	Ý|ò·àÖaæ41A2	Wç­æ­Ò¸ è2	ûñ&lt;ñDµ( 2	/;z6?» 2	©3P0QøN 2	ÕNÜó÷b 2	Ç¬5&gt;7 2	H¹þäóÂª¹&quot;&quot;(2W	îQ±wHíJ½ 
+     &quot;(9DQr¾â 2g	*vÙE©3Á½
+    &quot;9DQ` ¾â ®á &#39;É. 2&#39;	Þ*þ
+   
+2	!õT~ 2	Ü aÁ2	:EýûpWG2	ÃÄìkr¯2	C =TÞû2	ð4&gt;´sºG2	âØ;¿F&#39;òv2	p?ß2	½ar	&#39;&amp;2	Ìæ&lt;å_ 2	Y³÷1hË2	»ix½i°2	ì!«æÓ2	qêÅG^12	Ê4ð¨.vÝ2	Ïbkßha2	mì-b¿¤2	¿iÊ&quot;Äná2	Î&amp;cðG·B2	ìÅ	û¢{2	;¸Mú©Ôº×ÞÛð § 2	_+ðþ{²Ç¾Ü	ïo 2 	i&#39;´ûä\] ^ `2!	%Ç
+¯&gt;T&quot;6 
+  2	¡XRÝ¦Â8  2	SETÝm°#  2	éäÍàu  2%	R¾`þûûo   2	,/G Æ`ð]¹e2	8¹ÛB9ó2	ÑwL)áÛ` 2	ßúq¦(¬b    -2	&#39;ÅJbI°ãÞæ¼ á2	ÇÊìS*ÀÖ&gt;ÞÌ,Ý12	+Ì
+Å2	Ð·0Ñ-2	y	x|Ô«¤2	qÓ¦ëï2	Ò!îs4ìå2	§Í.»]6z×2	1`E8PL2	ùGãêù 2	þÙ~þÞöâ2	^¨yóÒp) 2	mê&lt;dAæÙ(
+!2	=NÛÁÇ¡ö 2	aßMHcì­«ÀØó2	Ë«c&gt;&amp;ÝY=5&lt;2	 2ðe«ó 2	VCöWnFþ/5_k2	zvPârõü«Øó2	bj¿©Wà°ZCK2	c#Æ 2	9«ûþ~¥©2	ù agg&amp;« 2	Þ35EkÂ(
+!2	ø*Æ°½ª¨Ïò2	aó]Ä¼i
+2!	iYÔà(lé¶° ôÅæïá³2	íÙzß#
+}2	úº6âWô2	=zfÖ4Yª	Ï¡äÒ2!	|èùöftÚàôÅæÎÓïá2	Lq3£3ñÇ­â2	
+m÷2&quot; 2	ì(«Ñî= 2	aZqä&#39;K 2	94Ö&amp;¤ïº 2	¿Ã?Ôì½£Àê*î7ÎÓïá2	n&#39;Mu&#39;5gVÓ§2	ÐÛÚGø­çäÒô2	?@çáhA@ó 2	*9êk3AûG2	qÊö0)à 2	ÔS að2B	mçþæ&quot;Ç±û!)/ dr÷®·!2,	×Ú¿ÉÖKè=L _wºé â2	Îi{Uè 
+28	Ö.ZB³ $)/5Ù÷ì2	h,PÔIo(M 2	élv5ÈON 2	Â:ò)	GªZDM¿Ù2	-a~}¹fø;5&lt;2	ÓNô:ùwr2)	P Ùßü^õùóQâ	
+À=ÿÿÿÿ2	ü|&quot;h¬ 2	±{|ÿl  2	Òx*Ñ£ï2	Õ·Îl%TéC  2	ä3PÝkl  2	J;ÉÀÎ¥Ð
+ 
+2	þ×Êx,c  2	 Ëâ#_Å 2	h¥g©öL !2	Åøpl?»µ© !2	õ ´/`ö !2	£&gt;@W°ð,  	 ,2	\ÍM ®ö 524	cG¨ëÒ]¡DQ â ¾úÁ2	Wf6z«ßo 2	«ÇyoºrDDQ2.	ú=ÐqLªÝ â ¾úÁ2	&#39;&gt;cYÔ3 2	$¢z­¸
+Ð2!	æ¾ÌÈXqô 2	ò2®üZîBör 
+¾ú 2	«ï+x×pÆ®	9D r 2	wÅÿ³Z½¾1
+2)	þB
+Ò&quot;~ DQ2	&#39;þ¾¸U!{+ 	 2	Ý~LÃ&lt;oÍ    2	¥¨&quot; úd2	Ñ}ÃÑ¹2&quot;	5	¶W&gt;«®Ã  ¾2	Ô»elÇTk 2	õÖs_ERe!   2	£[ÒÜÏë¸ïoª×20	G6çÙHF!÷ âúÁ20	0ö!áiù÷ âúÁ2	½d&gt;&amp;B(2	É_ª¾Åz¦. &lt;N2	¾sÿÕ¼æ´ 2	eÞ vÐ9² 2&quot;	Ç~©ñÎì
+¾ú2%	áÍe	W¯&amp;ø7L i 2	ÁwÅtÏ 2	ùÜEÿ	   2	±²£UAÀK (02	Ì}¹&gt;¸Z  2	%+ý¢%W  26	ÖtXÒú     `râ2	XÏÇÅ  2	|ùJ×{^Ó2	}tW¹P¶2	9ì«=w©Ô   2	GÉdýB   2	ßódÉèãð9 2	k`LMÆ&gt;aj2	»xQ;Ç2	}ô V}2	¿Ð`v	&quot; 2	|«iÍÀu31 2	|ÁÙøKW 29	8¼Ãã`     râ2,	Âm°	
+xpÕ âúÁ2	·ªtâk^5 092	äè	÷1   2&gt;	çÐð&lt;èô   
+ Q`Á2	¯$âÝeÀò):ÑPïo2	çÎÏk2	ÿüýAË! 2	Çö¥Þh  2	ÿðïö¸(N 2	ÞM5è!p 2	 NÖ=jN# 2	PÞ:i§-   2	ó°£úæ²w   2	1vÙëÃ*   2&quot;	LEeÚò¬%¡   2,	r¤êÞ ; 
+(0Q`2	W5/ì¦7¹k
+Q`2	b[á	G 2	[²U²@ 2		F³ÿh 2	èK³ì¦Ûô&amp;
+2	é¶Ù§ô,ÆÜö2&quot;	;ÖÎO@Y;yû®á2*	C}YAE®.ðþÜö®á2 	{ïØ5Óä£ 
+ 2	:Á&#39;þÿÊ ðþ2	Zbû)áz5R &quot;092	ËWÎ/È&quot;9&quot;2	FñýrQ: 2	#:§ä` 2	CHøWý 2	)¼ñÓGW 2	ôb`/¹ 2	\m|TZ 2	X6;ÅÍ2	U?&amp;Fj.a2	ùDÊ)]H2		|ÛÏÂ¨S    2	WtëyÐÎéD 2	JIt¥$þO2	Ö©úKÓPç2	lº`â/ 2	C³s6iò2	Ï^
+íª¨: 
+ 2	 DëþF&#39;Ø&quot;09 2	)´eÇ}\¡î 2	»LZ.;ï% 2&amp;	9¹â~ø4¼  ¾2	C *|sí 25	6ïv°àò
+ 4B ÜäÄ¾2	=à&lt;ÝúÁÜÄ¾2(	ß &quot;|èw5±
+ 4B ä25	ÔAñïÁqWò
+ 4B ÜäÄ¾2	ÏàÝ^ðò%ç2 (02	k8ßÿc¹þ 2	Ù=:7ì!¸D 092	¥!ñ°gºds2	ÄEèô%Ë 2	ÕÒêñ$ &quot;2	ÊTÉC&#39;  2	HS3@&quot;ý 2	(wøC I 2	v¬Ç	ç½k 24	Ësè=nð.ß
+ ¾â2	PgÃUí²ìÈ
+2)	0ðqÐÒW~ DQ2:	zÎr%¸;ÈÓR
+&quot;(ÁðþÜöáþ  2 	µâÝP5;´ DQâ2.	ÿÍl¨®OÇ
+ Á2*	ÆG©XMaÌ  úÁ2&#39;	Æ×bÓÊË-*  
+2	³)tVçú,¼
+¤#2	»2Ö£³Ò¯  2	ÑÙÍ4vÍñ 2	â1DÉq V8 2	ðCÆ§;öL   2	fò3f   2	êð,ïùt
+2	¦¡óUÁgøÆ2	kkÏjjíÏ2	uÅö Ù(7	
+2	Öi¸çÜ_D5   2	yiVúìA 2	¸âE¾¤J¤ 2:	¿âÎBÛ¬S
+4BÄ¾ÙØíý¼ 2	¸ÆðúÃlÕ!Ä¾ý¼2	ðzC ¾µÙÙØí2	Ù&lt;NoX¯#ÙÙØí2	_ÒªÒg¯ÙÙØí2	ìù:38 lÙÙØí2	ûy]wÙÙØí2	&quot;9.á2¨CÙÙØí20	 J1¹#×1
+4BÙØíý¼2:	6vDzÀk¬S
+4BÄ¾ÙØíý¼ 2	q xÿ­.Õ!Ä¾ý¼20	áj Ô­~×1
+4BÙØíý¼2:	6W¯H|§ê¬S
+4BÄ¾ÙØíý¼ 2:	&amp;÷R§ß÷¬S
+4BÄ¾ÙØíý¼ 2*	Îw(|Ó&gt;
+4BÄ¾ý¼ 2	Zê{}+óÿ8Õ!Ä¾ý¼2 	^°Ø3¹°Nþ
+4Bý¼2*	1 ÔG®Ó&gt;
+4BÄ¾ý¼ 2	Ó;Eû¾&#39;Õ!Ä¾ý¼2 	^GÂ¡pÇþ
+4Bý¼2*	¬±&gt;ªAÍÓ&gt;
+4BÄ¾ý¼ 2*		#%ÎWRÓ&gt;
+4BÄ¾ý¼ 2	ðSÑ#KËiG
+  2	£¨Aê{G
+  2	ß(æÙÖFg#. 2	×ºÚ°ls&lt;   2	nÆ¦+â,Ê 2	B§ÉÈªK  2	ìpöPFçn  2	úN,ÛS&#39; 2	)-÷MBÌ  2	[ÖW-AÑ  2	ÒooqAôU 2	àßwÜ¹ò   2	$Ë^wï   2	Ö3´¹0µ 2	¡R¶ï} 2	F^)Ë´gÇc 2	7/3ýÕ7¾§ 24	Oÿöþß¼´J)4ÙØíý¼ 2	î0ßâbvÙØí2	Ýc,HzÀ=¥ÙØí24	×ðn/{ô´J)4ÙØíý¼ 24	¢^QgÐ&amp;Ê´J)4ÙØíý¼ 24	lLç4%c9´J)4ÙØíý¼ 2$	Â°»°6)4ý¼ 2$	½ó­êè¤Ý°6)4ý¼ 2	á·Bµ÷2	U8/Wú2	³.­§ððÂw2(	0=ä*©©
+úÁ2:	&amp;ó@Ë_ý
+&quot;¾â¾Á2*	EÿaôTz½ &quot; DQ2&amp;	ÍËõ,ß*·ÝðþÜö2	½_æ Ä 2	ácüëXu¿é 2	çré@ÒW 2	å×f])Y	 
+2	7³Ý&#39;ø&#39;Øk	 
+2&quot;	 ×£ç¾Û£û®á22	¡DÃo2§«AðþÜöÅÔ®á2	g,ïxs«2.	6ÔrîË
+ ù2	Åþv9(äR &quot;092#	Ú°nÜÔÖ?&quot;24	1*ó.èÒÚ
+ ¾â2	¢ ?»èæ¶ 2:	 Ó¦Ë^·T
+9DÁþ¦öÅáþ  2:	Tª»Ñ¶T
+9DÁðþöÅáþ  2:	Ç7?0A¶T
+9DÁðþöÅáþ  2:	©Ó&#39;ó@»¦ ·T
+9DÁþ¦öÅáþ  2:	õ¯èoaÃÍ·T
+9DÁþ¦öÅáþ  2	gIø­RS 2	þ0á³ {àÉúîûÒ2	Ô«ÙëÀü&lt;@@2	Q¬ñMQ9ï 2	×ÒuÂEQo 2	ºÁÍfob2#	±îfn¹@6w= (02	§Á\Â~o&#39;¤#æ/2	äóÇ$Ýép2	þ/ÔhÔ 2	¤ÊáÔ;. 2	AÔW¨-)¾y 2	=£ïË C­î &quot;2	[Â~áÉi~ 2	é©Î¨&lt;¢ &amp;2,	Hó væµ   *02(	ji¿ü*`   *02	TÛ~å2	&#39;9nÏ¼$G  	 2	ÓQª,v5 2	-z¤¶{´12	÷9a6îÇ 2	±v~­@ 
+2	®s{ÄÅÃ 
+2	&lt;
+Ë«2	Ë
+z¯.Àê2	-uâÅRÐ( 2(	ß(.©»ä   *02	£Ã	[
+± *2	¬;Hma 2	pzl±z
+ 2|	ifõ*¦í©¤      #	 
+       \    2	­^|CHöõ   2	þã«æÊG] 2	ó×â ë&quot;;
+ 2	î¼z³N	qm
+ 2	*ALô !2	t&lt;?+=Ò¢ 2	S&#39;Ã®òåÿ2	ÛÉû
+&#39;Õ7 2	0Tep¯¼P 2	l@oá_Cª 2	°NiÏí0 2	]d~ß÷_y2	Ù¼­A£÷A6 
+ 	2	bNÜs}A2	P9.ÎUÃ 2	9AÏ7Eµÿ 2	×í£ßu2	a÷Ô*ü}A2	ÓjgéeÏW2	Á÷4¢ðÁa 2	ób9rÉÑ 2	\¡gj{@12	+§øí(VÜ 2	ª¹À7,62	ñmªVý 2	HÅïI= :2	Z{u¥2	æ°MáÎÊÁ2	°5ÑÉ5 Ä?2	Ùó+Þq#óØÂÇ Ôè ¼ì  ! É/Dëa §ÉÓ ¿Ä	¦ÖÎ¤ª(ë9¿ùv
+ÞÊªþÐô
+ðïËÐ23	ÜÂoJVú&gt;ãÏÔ è ¼ ì   2	RMºDgëÍÅ Ps í Ôè¼ !É/ëa §ÉÓ ¿Ä	¦ÖÎ¤ª(ë9¿ùv
+ÞÊªþÐô
+ðïËÐ2	VOßAEÎÐëÍÅ Ps í Ôè¼ !É/ëa §ÉÓ ¿Ä	¦ÖÎ¤ª(ë9¿ùv
+ÞÊªþÐô
+ðïËÐ2	S¸ÔÛÛÝ &quot;2	PiUÞÖÝ£ÀQ ` r ¾ú Á ù ðþ ¦î	Üö ÅÔ® þ &#39;É. 	Nÿÿÿÿ2i	&#39;hâfR²(±ù¾úÁùðþ ¦î	ÜöÅÔ® þ &#39;É. 	Nÿÿÿÿ2	µñ-6&quot;,ÌÀQ ` r ¾ú Á ù ðþ ¦î	Üö ÅÔ® þ &#39;É. 	Nÿÿÿÿ2	e|N~7l¿ÓÀQ ` r ¾ú Á ù ðþ ¦î	Üö ÅÔ® þ &#39;É. 	Nÿÿÿÿ2k	dy&lt;&#39;üÞZÓ¾úÁù ðþ ¦î	ÜöÅÔ® þ &#39;É. 	Nÿÿÿÿ23	Kk7FÁb#ÒQ ` r úÁ ù2	¢}&lt;t\¸q%ïðþÜö2J	ýØVDw*¬      
+ )­2	%û¦æ¹Á 2	][;¹E?äÉ ­ 2	ì_@ÌFdÇj  2|		A×Å¥Ì¿K \ q ½  Ý É Îñ ¹®
+ÛÌ ½ ¬# ¯+5Ôx2Z	(¤»Ëê¤º÷ä Ä¾ Ù 	Øíïý ¼Û&amp;1 ô¢2#	&amp;eJø¨  	2	54{ dQ  2	7qAoÑª2	÷þoý&lt;$ 2	ùþ:7ðN´$þ &#39;2	Ïêý¶VÓ´$þ &#39;2r	ËÅSUfÐãT¼|  0 9 D Q`  ¾úÁ ðþÜöÅÔþ &#39; 2r	J{-ÆxÎ¼|  0 9 D Q`  ¾úÁ ðþÜöÅÔþ &#39; 2	Äõý.´$¼Û&amp;2	?ôÙW´$¼Û&amp;2f	ÎÊpÃ9ö¼|  4 B Tk­ äÄ ÙØíï¼Û&amp; 2f	¹aÞ½ÒfG¼|  4 B Tk­ äÄ ÙØíï¼Û&amp; 2	¼Dú× ç 2m	XÕe1ê=!ð 0 9 D Q`  ¾úÁ ðþÜöÅÔþ &#39; 2	4hÊàäjÏË 2	×÷Výÿú 2	1çß¢Nðk2	1tyÊ{   2	ç]·ãn2%	ë@õØ    r2	ùèvè` &quot; &quot;2	oÊ$îç-A«´$þ &#39;2r	Úw4ïðÞY¼|  0 9 D Q`  ¾úÁ ðþÜöÅÔþ &#39; 2	ðÕ5È	R#LÆ !2	 µ§Þf9¾  2	ÑAÍ[P  2	ë«aÈy 2	úl~áÀ2	S¿Õ¸WÏ¤ 2	v,ëwÔg4x 2	«*Eåy.Ö 2	V©r´3± 2	%ªãÎ¤Ø_ÐÀ 2	j´¯ÃóÓ½x 2	(â eçæï-ø&amp; 2	|Ü9ýà. 2`	Ñ[ÕoëËen². &quot;&amp;*38 oz ¸  êÄ¨ 2	µÑLoµqØÄ 2	¾ï&amp;7E³#   #2	iÙWó@»2a	Ec¯U+ÇÈÓÈ¬ ²áúô³Á ×Ø Ðà/ 
+ïÈ0 ÚÃÜ2¾¿5 2	R* ÛÁôú4õú42	¨÷¿µN-,£µ2	+Ôÿ&gt;M]  2&#39;	¾åY~%  
+ 2	z¤­Pº 2	-Ý;ù´ 2	+ø;ÔF2	¸&gt;^! !2.	Jínu«ù®&quot;    Ëò)2	oD=r&amp;Ï 2	Fiö7- 2	³õàø 2	â²Ü g=2	ÚGhýa#ÄÂ g 2	ôùÏê§*² 2	uÒªÄ&lt;NB 
+ 2	¡ºo	ÕÚ` 
+ =K2R	Ä÷sýtB£    
+      	 
+ 2L	Ì÷Õc}@¤\         	  2	I±pO­ &quot;2	eR®t1ì©  2B	uM0²Æ¢£  2   (09D2	î&gt;÷å8Kèà Õ2	3öÍ§&quot;T  Õ2	Fá³«èW  Ó2	Íâ]«   2	Lð©áf °p 2	NRåéy(  
+  	2	n¨±P¬Û 2	Ü\º¦¼Ú 2	§ª¢m~±O2	úCú(ÊHÁÅQ ` r ¾ú Á ù ðþ ¦î	Üö ÅÔ® þ &#39;É.«7	Nÿÿÿÿ2	5 Úbmö÷ðþÜö2n	{óÏ=ì¾úÁù ðþ ¦î	ÜöÅÔ® þ &#39;É.«7	Nÿÿÿÿ23	¯¼òåçûç²ÞQ ` r úÁ ù2	  å-ê=7L2&quot;	Váí^Ï¹ 
+ 9D 2	tÙ°};z}+Û&amp;12	¿¼ q×yð2	?Ôkg}2	ëðÂy2	¤k?@¾.¹¥¡	ôd 2	ovZ¥~&quot;uçfôd2	x,ß¼XøÜ2	ü¦ÝSªÜ%2	¶ÎÿKßÆ&lt;_%2	Éz&#39;ëZ5X2	1ØïJ÷I2	&lt;÷À:LtEÃ 2	ðMÂU»®LÏ2	ðµùA&#39;Ô2	 ÏòËÏJ8 2	ðA[2	qìWC!&lt;2	¶Y&#39;DH2	¦=TÅ}ÙÊy2	HÐÝªÆR®2	²9¦»g7H.2	±¡A¹]§2	/Ij(/9Ê§2	sß¯:&#39;2	4Zk¾ó2	JID)§è. 2	´&gt;j©¤TÇ2	d²Ë§UY¸2	ù~ì¹2	3Fúð^`o2	Iè{N6eù2	ü8Ã+2	Ñÿæ·ÏÝ¾2	:x E­x2	ö¡pO-éÜU2	ú¿n&#39;®2	á+½¦D°ÑØ2	V_¨%2	Øyw¿)AÃ2	0¼\jrèm2	áF :.\2	Nâ^èÁ:
+2	ó|ÜàN2	øÅiRhíY2	ïÑ	TÎvL2	/«/ª#Ü¸2	ÓByêmø2	+=usÞr2	 -Ö&#39;ù°# 2	ÒæÊCõÞ2	6ÿeUqR2	Ùg¤ô2	LÓ-ÛÉæÆ2	ü\F}Ì\Ù2	?ï2	Õ âNÙ2	Ô0ÜyIzÈÉ2	²Ý{=úFÈÉ2	þ1b¡©R K )2 	ÍcsG¼ðN   ¬H¤_2	p¶¿ GÆ2	¡ü AQ÷&gt;ýÃ
+î2	oi/Á¹52	X$(¿µØ2	§ù=afò×2	Â¯(æ%Ìæ2	&amp;{õ²¾`¼2	3|ôÖd»À2	8Ós2Ë2	äÀán]Ë2	(N\ëtÇ2	hx»ÊÜÿ2	9ÓÙÏ¡+2	m(óì®b¬2	@&lt;Úx-¼2	ß2´452	6MTÁô¢2	z1¥íO2#	X£I÷ó½2	ñ/ÙØûä 2E	KÆs½ü!ûêLi  ð âª×2	ÞîßªVñÆ 2	¶&gt;-ë6-gÉ2	ðYÝfß¤Ö¤¾úù2	T]¦N¶î2	ÈÎì`3é®2	·ö#ü|S2	¸Ç«Æó2	Ù±tËW2	#z8ñ«µ2	òÀAÏÞ$Z2	áiÓLÿàZ^2	e
+a¼.º@v2	®¼Ps2	\WD!LM¶2	gj®r2	@Q¸7÷uÚ2	3Ñªh²72	wá&quot;\ï2	Ä(jAAÖ	 2	bÙP5Ûnm2	iâ¾
+¹&amp;I2	3jcO l2	¦ûwï«q2	¥·TÑV 2	/ù$$9(à 2	Acöü&lt;ç 2,	ýÿÐ²y Ña§â:ÑP2	Ñj©³ìl  2,	«Da/nÍü;Ëð§Øò)2	;§ =¾kÑ72	~÷7X2	âàäè&#39;2	C{Ç,×2	õr]»%«I2	d|¸bÃ]µi2	PðÍ¾ù&lt;¦Ì
+2	67ïúw6P
+2	¸ÇA¤à&#39;kõ¤2	]µø22	¶Øà¥R¯I 
+2	Ê|À½
+
+2	ý°¥ÎQÞ	 2	ìÎQ-5=a	 2	LådûY%	 2	¦Ë¯áQÊC4	  2	¦¥½P¡ 4	  2	ðrÿ@¾5	 2	hÖ#!ì­?h	 2	°9fDZ­(	  2	àé]Þ5	 2	«¤Õ5ÌÏ, 2	å@çÚÏ¥T	 2	Dõ 3±y 2	%µª,÷¥Z2	áOäØý\b`2	»²µ2	~f6%Hä2	?BÏ2	@öÇ|ÜÙ2	ÚÐfÍ2	¡¿ÉH2	¿¡±]ýD2	Së\¬é«5-2	ÞT­µdÙ2	¬ ëQ*6X»2	xÇN/X-2	0o½èÓêÞ!2	oü¨Mñ|2	Ê?]yÒs2	IÍRAÂÛÎ+2	osÜ61ÖP2	ñ`Û®ójpá 2	[Ú&amp;Ð~ ´h2	åð&#39;(çØé­ 2	ÙÚáL´Z\2	Àö 8óIô¢2	u@tOéü&amp;§zôd2	K¯Aíë2	#þn-÷52	+ø¿2	Ò£5×¥2	6kÅõå2	&quot;®9pÞ2	}ÁÉÁ2	¼/ÿØÖÞ!2	eÍ	&gt;½2	EôíR»§2	gîZ¶î2	©rµãøÿÎ2	@»I\Sc}®¯Î2	o!Ýñì%°ÄÎ2	Zý-_èÎ2	Ê:®Õ¹Î2	Óù«Ë#ÜtÓÙîûÒ2	ÃX°ÖÌbê2	áï8Öv_ 2	Ï³Qæ 2	v{ÇM¾V® 2	iI¤î1eµô¢2	yµU·* 2	GþWbxâ 2	ë	Ï[|k2	á&lt;êµú 
+2	2\Râéñ
+
+2	í¥ÔDIá2	
+Ò®PßÆùð2	í¨àÿÂq°ùð2	½÷Ö6æoí 2	jÏèWÿ&gt; 2	&quot;¬`¹jZôþ¦2	ýT[Nî
+ 2	ÜÔSö¼2	ßä9©âk2	»G:;H2	Fàñà2	gõÑyâlhá2	aæ.ê2	 À ²Â­ò2	à+	ØR¹2	1±jÙ&amp; ÌD2	½K·pÿ§2	\ÒLþ2	O_Ã£ós2	Y!þ±µkß2	¸­ÍøM2	ÃÍa¥°åbu2	nJçÎ2	WnâäX­Ï2	DqÈ² ¡s2	¿³r2	{ºÛ\ÒSÜ2	Ì³ó1ô*2	°ué¯692	bmñ&gt;Î2	MJü !¨2	aNp¬2	÷ä¥ü?¬2	ÊKvc2	©AZ²³Í2	&quot;CÌ?èçíï2	Îlî².,?2	mz»ÿ/çU2	×Óyà ô¨¡Ú2	8ýxÆíó¨¡Ú2	û5q¥úzvô¨¡Ú2	ÚJÉag²Êô¨¡Ú2	QwÒy[¹vô¨¡Ú2	¹q_ØÆô¨¡Ú2	ëcØâ\³9ô¨¡Ú2	rÍüZÑô¨¡Ú2	ÈAÈôiÓô¨¡Ú2	æ&quot;¡©½¥ 2	9£ÒÖo	­	 	2	j!{öÑ	Z2	ÙÞôLiTý$2	bÒÖ¡Øª2	ñóN#Ep/2	 !´ÙÎy2	²{È$ZYø2	æ~{KOÁó2	(X\~(2	Ú/Â¬2	TçËÆòÛH2	:Å5aÔÛ2	 A$tiÞM2	ní.zò2	ii.&quot;¨2	Þ«Ï;m2	þï÷t¥g^@2	}sbVöò¶2	»@¥Ntju2	DEÀ&quot;R·¡2	£Àç¸2	NÄ0G0n&gt;ò2	_¯°«¥w¨2	ÖE8&amp;õ,2	ò2^¶R2	¾;êÅïÝÈÉ2	]bµrB?4ÓÔÛÔÔÔÛÔ2	ýö8bd|SÆ²á Ç²á 2	ýÿâûl%ÔÕÒÕÕÒ2	A%®pÍôÃ¸õÃ¸2	ÛôÓo¦ì¨§ì¨2	¬²æÜijªµñéòé2	§±!kZâÀeâÀe2	5¡Èò¿Oí´î´2	¸èH).ÓÔÛÔÔÔÛÔ2	_5ÈµñÆ²á Ç²á 2	:aÊ´&lt;oÔÕÒÕÕÒ2	ïò¿ ;èôÃ¸õÃ¸2	p[Þ«Ö¢Bû¦ì¨§ì¨2	ÓÞ&amp;°!lñéòé2	QQXÒhï:âÀeâÀe2	ÔhK*ÞVS&gt;í´î´2	:éÇä&#39;×Ê2	ªûòpmK2	U¤&#39;«ËB2	
+(5S5&gt;2	·é ¾Ì&#39;&#39;É.2	@Uw8ùN2	Ä.ca2	×Ä5Æâ¯g2	ªJÂ¼Ëò2	úú±µH{;ë2	{¿ù¡e^2	â¹õ3¨
+2	ìÖùO 2	ñTqR^òÔØ	2	 rèÈ|: 
+2	Ê¹È2	íjûhÛ¥12	«­þà´wl¹=Æ:ÁA2	ÅM´¤Ã2	û±^NR0U2	µöd?ë4á.©42	ïÿ¯Y«ñéæ4á.©42	{nð_ñõ2	3âóÍÅ@¤Õõ2	3ÍÆQä=Ûõ2	¾è²kb_Ñõ2	£Ûeòõ2	`Â5;Iìõ2	¼èºÝcøòÔØ	2	osàO¬¬	ÔØ	2	NLèg=@Ö 
+2	z_©7Íõ2	e
+	|±v¬Äõ2	åA]Rß2	&quot;Än GMzÞõ2	ÒÒNw9 
+2	ÒE±¾t8£   2	\H&#39;Åç¹=Æ:ÁA2	Ø÷x.3þ¬òõ2	ÏH&#39;Éf¬	ÔØ	2	ÎõzÈªòÔØ	2	¥Ó§KÆòÔØ	2	ûÖ«L±3¿òõ2	¹;®ÐÊî¬	ÔØ	2	¡CÍÿB6òÔØ	2	ñöË8Ôòá9òÔØ	2	WóüiQfÌ2	boÚê0X¼Û&amp;2	@ô&#39;¡^5=¼Û&amp;2	/&gt;ÉÁãÍ#òÔØ	2	«±Ü÷CòÔØ	2	fÿ;%¯`á 2	&gt;jÉÜ]üÞõ2	¹éNHj6V?2	Öù²²ªú¿­2	ýr«JWÙòõ2	ÂFW:Ó¬	ÔØ	2	#uÈªÓTÃu2	A9ÍHýH2	jé=&#39;¬¡Ã2	&gt;+÷¿xó	Ø	ì
+2	Nºâf¢ÉÙ2	Ç(G¾uäÀ¾Ù2	$cæ¦¿F 2	Ò ë,S7§ 2	Ûy· 2	ò^6¥2	E;Í¾2	JôÃ]d2	åO°d:gÙ¿­2	´½5?*öh	2	T².Ó0G2	VX|ñzkéú©¶	2	§éü0fþYòÔØ	2	£K¶f4#{òÔØ	2	AÃJ¾wòÔØ	2	­0ùªÑòÔØ	2	Á¹ç*G0ÎòÔØ	2	æ  ÆdB`|òÔØ	2	U =cªµtÁòÔØ	2	ÜO&gt;&#39;ï^ 2	_ÌÞmäxîæ¿­2	4ü#j¦uP0Þõ2	Í:á;fÃÞÞõ2	Ò8á²öòmÞWïv2	[h2®)	1a2	?N(øä ¢2	,wCÿ¤ô2	$¾yIñkò2	pî´°×\Ã2	-Ùð¡l2	ñ×¨Dë2	Ù÷!+å 2	°Ñ]=´®p2	MjÓ¨Û2	B«¤ FÓÊ2	~d9*Ñ2	òÚZ¦G+2	
+S5¹©®2	ã
+&#39;²2	5¬XÉæK2	ºêX±Ë´2	· vÇ4 è2	xIÔ±¬ØÌ2	qï`¬°(^Æ2	uLw¸2	T­sÂß3­2	ÇCU7ñ2	!£ æ¨I¨2	¢%Ó2	¸Xn®2	¦Y³ú±¦
+ÿÎ 2	è,l\Ö&amp;&gt;þMÛ&amp;1 2/	Ì
+÷ä¨bÐ!Û&amp;1 
+ÿÎ 
+Ï¨Ã 2	*ÕÐlV 2	ß×ÿM®üMþ &#39; 2	©Ìv1á¸  2$	Íhh0@¸ý  äÄ 2	Û4íÞu
+Þ 2	ºÇ³Ú&#39;Ód  2(	Y*!ºÍ  äÄ 2	´%&#39; 2	Æé©O  2$	3#O&lt;Öý  äÄ 2	]?bô¿n  2	áLø³Y  2(	ÊtIÁGÙÓ  äÄ 2	*hÊ£J Ì¶ 2	RÎê¢$ÒÝÙi`r2	´«Sqú&#39;2	`ÿjáHÁµ2	4¯iÍí}2	 Ny%Ûã2	PÔÑg¼2	ÕDÒÇÃËV2	Æö£3}{p2	æÖúÉ&lt;2	çÍ&quot;y´¤2	bCý#2	1YÖÖ/Ð2	íØÝ\?Ò¡2	Ìån§D2	 &quot;Ã?:&amp;2	ÛØU¼ã*fp2	½,ÐÊløk2	9¬×kC772	5 4]ëÈ2	vXÝ30u2	°wî:&#39;5)2	ç&quot;cNù[62	.±Â¤Êwºµ 2	º;»oÄ¾Ê2	DÑõb3^2	übõÔ6z2	ü,¶M+§³2	ÝqF¨´2	7.¿Á×2	N18y
+2	ý=ú*5 2	¥aþSö 2	fð%ä¶s 2	ØûÒÎù 2]	WCÂÆ¾Ì èÄ­  ù3 êA µSÚi ùÞ©× 
+Ç±Ù 2	Ç&#39;
+ù{øâÕÙ	Pÿÿÿÿ2	fËísñ-.2	[aViyC2	}JkïaQ2	?x\·a¿¿î2	­ñ¥ê Ùð5âò)2	i á õ Á i24	-mÒgáêµ7LûÒçÿáÉU¬Ýv
+º½ö·2	xHÔEÃÐ£¿2	©}jøêõiÿ2	¸IoÜ=2	÷&quot;±3¿BQ72	Î»
+{ÖÐl 2	U¹wy\(,î 2	¨ó©A4å 2	j]¿$ÞG 2	¿aüZá 2	þ«¹Ð§2	/­nµ}¿A 2	âaî!E³2	@ÂivõòÔØ	2	±²gC~kòÔØ	2	FO!&amp;&quot;UòÔØ	2	Ñäú/ÙòÔØ	2	=Fyå3òÔØ	2	ÈKÎûÐ²ªòÔØ	2	HU`ÁzVàòÔØ	2	Ä¯1%zµòÔØ	2	PeáÜ)~òÔØ	2	A6ÙeJ 2	àå:Ød792	yð){Yó« 2	_*ÐÌ2	´ ÝÌ¯® 2	f/Qé	¦î	2	½»_Iä2	^3VôO:Ô2	Ü ÂcÑªã è2	1Ó5kàré2	¸_Å¸Z02	OsÜeýZ¡2	ü¶Ï	|2	0ü	çÝ¿2L	YÄo¤ÒÍ9ÿ 	    &#39;;I§ÍýÔ¿2]	ØÇM¹p-úç	     &#39;0§Í¿Ã¡
+Î¶âP£c2.	zuÊÃl2^v  	   2[	¨â{s&quot;Þ8òÊ.ÛA âP £c z ý ¬¸
+Êâ¿ Ïû ÿÿÿÿ 2_	« &lt;ÎââýØÛÞ/ÛA âP £c z ý¬¸Êâ ¿§ÖÏû ÿÿÿÿ 2	¾ÅvÿÍàc2	rerÁ2	Na:i-©D2	¸%ÞQÖÉ(2	+U²Ø³EF 2	©9üwdæv2	E´º+3{2	N,H.]^2	Úå ,?2	½;ìºy2	öft´ËMâ2	ÜÑËÐ@ð2	Ï`ñ²i#¬2	Nc©:Ó2	ð ¾Ï©2	µúiëYåý2	D=É,³2	ê ;dh42	ã­g	$2	.ì/¾v!=A 2	;lêe­W 2	!IüöÈ 2&quot;	»­éÇ   2		×Iï­Ò2	Þ~tcµsL2	|1¯K?¼2	ÏxËárÇ
+2	 ¢Õ3°¤Á2	QôãêÃR2	¿ËVâe)2	³åuÅ2	UUÀ2	s¡+^±)Q2	!¥½&#39;6úJ2	7¡&#39;¬12	+*ÐóW&quot;2	!;ô³z2	8§ÅlwËöô2	}UP¼Ú2	ïå_:l2	¨4ù*MÙ U2	ØËØo§íÖU U2?	*B¦¢t§i%DQ¾â¾úÁî	ÜöÅ2	ÅÒàOðx4 2	 È²¹ 2	Æâq	TKDQ2	Íood¤,Â&amp;2	Õø!ÄÜ7 2	(Xû+DP`¯2	Qh­p©  2	4rOhm  2$	*È¨Y]ÈåÒ&#39;Â,ÿ1ÆýÝ2	,×oxcöYÒ&#39;Â,ÿ12	OÈtËøÒÆýÝ2,	­ÞnrªGÇ Q`r ¾2	?Ú8ËP&gt;¹Í	àÛ	2	Dcä°­) 72	!ÂÑ&lt;,jps 2%	XX´yEoi  2	òÅéÄÉ­(7 Ëð Øâò):ÑP 	ïo 
+ª×àª ¿¿î2	mþ;×6Dõ
+¤í2	t¦¿pÚWåL_w2	 ÓTd¦4HØu[2}	ºìop¥Ü  ×      	 &quot;(,0469Vd2B	Ý¨¥Õá²  8    ,02	I%k¦¥\M_2	Lú1lÉ 2	eÐ±Ð`12	|}ßPóëï  2	Çq&quot;]b)ß»2	JHû»8)Ú·Î2	Êg©¢j+Ó2	ÑÓhîJ2	ÑS¨ìSi¸
+2$	$ª-Z!Pï%ðþÜöÅÔ2$	Zñv=ªy¼ï%ðþÜöÅÔ2	¶ «¤6&gt;Z 2	£&#39;Zç®ê 2	&gt;3´êÐ÷Ã	 2	»qtY:Úy2	JÈF)¢ 2	M~`Ì/¯Ú2	wx)8B2	-ùYi¸9úFG2	9 ,·Ö 2	â&lt;.]7i 2	:ôy6SU 2	iZ×Ùe$	 2	T¤@&gt;É 2	lú5~@ 2	H;U³ß 2	dHYÜzûLØ2	°3~Î_2	7ÞÆS
+ºÚ2	Ãù92	Èñ¬¯*h2	Ñ«Øi÷à4Ô2	ô-;T¬2	~,÷ëM,ø2	ÊçJrÎ2	$¿ÂXÓ  2	¯ÊªÙf8Î&quot; 
+ 2	GFÓq Õz 2	pj£&quot;xÃÁ 2	ú«Ûz6²é 2	ebòüÅ2		o/FÖ¨ÑÂ2	 ìðcX2	±lõQ  ÕJ ÕJ2	Y¦å¥MÍ 2	Æ
+ãÐþÁ¿õ õ2	f·ºEð&quot;¶ 2	 Ö~#ÎJ¤ ¤2	iÙç®u/jö ö2	ïØ÷±¯	 é d2&quot;	ÎmR+	vÊî Ê ! Å2	GëòÙO 2	Æ&lt;ÀÛpQ
+2	« àÿ9| 
+2	KzÊïÅÝ±Î
+2	·q&#39;9oa2	Ìºø·é&lt;6!2	0ð
+þ[¦¥­2&lt;	!ïÒ&lt;²Í =@Z_di2	G³ÌÚçZ 2	®Rpði02	öF2Ax 
+2	¾ã~9/wË2	&quot;0Om&amp;³þ¬2	oèA¾Êl^ 2	Ó§¦ÇrM28	&#39;Ï­b©íæ  
+=@di2	U\ßngÇk 2	Û×&amp;/	 2	kh½Oµ4 2	s¶}/àW]N2	Z÷;]ºQi2	ø1;©Z2	¼ª*s)}2*	&amp;úwªj¤ 
+ RV2	à|fÊ(±æ,:=G2	¦@×Lq_ó¶!:^2*	É(3ëa2;ï CLVYZ\2	£ÎÕGOýY!:2	1F± AäÂ2	ÕíO²¸á?æ,:=G2	¢1u°Y@]^2*	øõ8&amp;bRï CLVYZ\2	ÉAS7R¯  &quot;2	Z×¿åýIÌ  24	\ºèI³H¨   
+Á2	+ Ý»á&quot;; !2	qË¯8&amp;2!	èPEª%ªã&quot; 	2	¢Âéß%&#39;=@2	=/c|$÷di2*	nº¿Ñ³×
+JNËÜ±2	ËB*e&quot;î2	Â7V¬2	*®y$	Æ2	)m1;`2	%ç[Ltµ2	\²KÄ[Ä:2	ºaGéù2	ÏtV]NUG2	Rq%Àk8C2	0@[HåãóÀ2	ñÓs
+2	 -I!£b2	%&quot;¿s2	ÎËÍt¨2	ð¡ÀÄÙP 2	Ê­øÁ¡@= 2	ªÄ×ýZa2	vÝ¨la 2	à/µz2	~-­«a; 2	°¿Ë¤¹F2	Ï¬%ÒÛ2	Jr
+qïTÂ2	&quot;FNãA#    2	¾jNîáÆÚ,Û&amp;12	õµ/ýpè2	¡Ö¾Ø 2	ÜSÖô 2	k`ïéá®  2	)ÓÃ÷wÕàR2	£ÇÅN,(02	)|øLÆ 2	[ËØå¢D2	kR~GRØ	 2	N$¤â?] ú  	2	gëFrg2	%ìDfÄ2	t®k?Ñ2	Ýå~m¦XúS2	j¢E	2	epuN72	¢&quot;éVà2	0U0Õ§Þl2	®JYHX-N52	ç$Û²Ïx@2	½Õ|`{%¼Ä2	&quot;}¹ð;Jn2	&gt;öÃÇÝ2	®DÉ?zr2	Xíc4=2	Ó^D`áóû2	&quot;ð0ÖË}¯2	ÚìÕ&#39;	ò2	5À ¡aÒ2	¾ÉÈ¤Ü 02	Ã¶]ôÍ£2	8mlø»2	pìàÖkab¤2	BëHçò®N2	hºNÙ $I2	È§&gt;m2F	èÍÜ£&gt;¸/1-/;êíðòöø2	båó­/-³2	=ÑãcñO{2	1z0QIð2	ó?
+Xú¡è2	4ÿ	¯Ã¸2	ÁI*6!]%2	iÓEÂÈ;2	bBw7úÕÂ¿2	bdyð×Ñ2	®¹	-02	uä·:¸ñm2	×SVx^2	¼nþÔ^å«¾2	T3sYè=2	ìµ£Þa²Û&#39;Û&amp;12	&lt; X2	ð&quot;Ã&#39;&quot;&lt;A2	î§¼9u&#39;2	Lî¤¬zÄ¡2	MìcÃL^ù2	zöL¾vµY¡2	¬uïÂØX2	û¡Ò&gt;³Q2	 uð £¤qT2	{v	?áÇ2	©ZôÂ&amp;Y2	ñ^÷Þñ2	Ð$¦DâÏß2	zË²ÿ×Íeþÿÿÿ
+ þ
+ÿÿÿÿ2	X©\O!á&lt;î2	¾+Uøùÿ ÿ2	4ôë-NWÎ Î2	¼p&quot;Fº º2	Þu	MÅ»%%*2	#$±¬BûÎQ2	wèÍ¶½}F 2	]ìî&lt;êX¦2	àùa 2	6þ$Ývº 2	m&quot;I Ä2	 Ôbcô2	DpÀÏ&#39;ÔY2	Æz$ÁI2	¸m!±cÕ2	i¦4þ¹õ!2	0©TW2	kÛw-ù2	é¯;©[Ðg.;2	±UCÜB2	QkØ2	Ok©I2	 ÀWt*Úñ2	SF¹2&quot;8é2	µ@ÅQ¸ íX2	@ñÖ¥2	ÝÏì¹¢¬&lt;2	Ïeõ}òâ2	ªò`ì&lt;+de2	Ø6H´t×J2	ãFúi
+¢2	³¬»AÛüÌ 2	ÞE=¦2	á¼æ¼ð®Ýæ2	5]&#39;ºGÙW2	ªÒþW°ºÖ 2	©EH¸[
+Y2	Kv­d~2	ë§sFB?å2	ÖkLýs 7 2	O$îa:2	]Êß¸þ¶¢ç2	FaÌ~I2	±´ÖlIIî2	§&quot;8¯TíQ2	oªrÀÃØÿ2	Óf×e1Ñ×x2	ÌS&amp;ïÎzñó2	p,¨Ë?H2	 í3 á2	D²öio2	-iTA82	ÖëÒYÉq92	ÜOË×M2	DE¦&gt;ã	Ä2	ëûÈZJU2	íYYôQ+ 2	Xðlú¯´  2	úÕ	;Â:* 2	»ìOªJz2	o«g£Ér2	(kÐ$lBËG2	Tu¨q2	\¥þÙ2	6]u .F è2	Z0mE~Y×2	&lt;/Á=ÅÃq 2)	ÉíævÅË&amp;Ò¤³µ¢2	XjFÊ|a2	cæT¹ 2	&amp;¥­¯Ëº 2	áÛ2		mLc&lt;  2	Ñû¾ÝàÉÖ 2	ë&#39;ÜåP|Î 2	ÅÜ¯@IKGI2	°7PDGiÜ2	ÚQæ!ÎxöÕä2	Nw&amp;#Z¼ ¾2	ý¶Yz=Aû2	¿ýÃÌ,\ 2	ùÍÅÄ!,¼ 2	Ì¯C2	1þÔ7&gt;ÿû2	/¯³è°Á2	xÌ£ýÈô2	 &#39;6­Iëc2	
+Á¿$l&quot;T2	N].mB×þ2	`·Ã~/&gt;
+2	¶&#39;t%E¾µ&amp;¼Û&amp;2	¨þÓñ¾Ð2	Z`ÕLo2	êß&gt;ÕÓ}2	~)$ã ¦ «2	r&quot;È¦ëÕy2	óÎ¯%ø&lt;B2	áe&quot;7xôT9
+2	µ¢Now&quot;T¢\§Øò) 2	î:¨tz 2	TÜç,ëRp2	¼
+ãÀ&lt;H2	¾Òvª^2	%Ùuójk2	&#39;M×WûÜ¨ 2	º¢Ãµ6v°pØâò): 2	*þ\~ 2	RvéKb2	ÿÄW~TÓ×³ðð2	F¼u|Ûu2	£ ë=92	;áÄÇn³%2	&lt;ÝpWÝ&#39;[2	MÜø®Ø2	lF×Û=¿2	öÅ9²qN2	çF¢MÕt12	ozÉá¼£2	7-ÂÑloÄ 2	n{`ú¦sr2	Síß`H/hR2	.Rð/Çnh2	T&lt;A¬GOòmÞWïv2	ûfù§(µiòmÞWïv2	79½ÉÿòmÞWïv2	eSWÃ2	TPÊ^&quot;H~2	QÃà#½âgòmÞWïv2	Ñ­¤§°Ô.åòmíV~2	õ¬KúÑòmíV~2	`åÌ¤qSòmíV~2	â+Ã7mébuòmíV~2	¾Ü{éÉ òmíV~2	ÉSi~[$òmíV~2	³£Ú­òmíV~2	ÄÇîyóåÂòmíV~2	þ8|7ÏÈÐ42	Üée &#39;cC2	#ùxssþ2	.-ãÁIá&lt;2	NÊ Ø-2	|QÔVx[|2	ØB9lÉ$M¾2	¥Fa[aÍ       !&quot;# $%&amp;&#39;()*+,.2	+c$ÂKÐô 2	¾ÆJù­^µY2	!D³3*~
+ 2	-Mp&lt;@UÍ       !&quot;# $%&amp;&#39;()*+,.2x	b¼±ÖYN.   !&quot;#$%&amp;&#39;()*+,.2´	ÇôªÚ&amp;ðÄ¤                 ! &quot; # $ % &amp; &#39; ( ) * + , . 2	æáíhÑ. %2	&quot;¥@tå 2	aÆ\Ay¿¼v2	ýo¬Py2	icT+ááíÊ2	Í°[|à«12	ò+G´ú2	&quot;=#2	sô@*ï2	¨x^ßä¾2	Z)5Ãõ©2	Ýâ Ø]H¾`2	Q3XÚ!Äù2	¾¿KìZ2	½ë&lt;Ïp/&quot;2	Vç&lt;3O#2	ß âX4º»2	ÂLxÌ ï2	s1ý¤2	2pî9RÙè(2	ß;4Cs¹2	Vý¥üz2	/Yî~ÖÆ !2	x2ÓûÁ2	/Øp¹2&quot;ð2	Á¥ç¨~ 2	éÇ-_WÉ2Ë-õ22	8bJåæp 2	ªçRðëY±2	·Îïì+;º*Û&amp;12	¼¤7ÿb$*2	ü¥òÄ­2	pcMÆ%G2	PÍ/u12	Ë¡öÄ&gt;j 2	öï`³÷«®\ 2	Ü~ngÊ¢aúQ` 2	ÛD\MÍå- 2	Ü´ÞPÔ2!	\p`ÿÿ¢ôÿ(  2	)ÃûûÒvL2	Û9¢´Ê¤¾2	KÞ¾Ë 2	£ÜåãB 2	@±{_1
+	 2	Ë3ÊÖýXÀm 
+ 2	L/VBdär 2	BLBâX×I 2	\cNÂ7ä2	¢:q*q5w2	%ðOÞ¹2	úÑ2dÝô{2	£õ¹:ïÓÑ+(02	_{·SJªÑ92	ù@ÀVý7ûc2	6Sgï{ô2	²$e¢w 
+2	ÀMW/É2	v­ëÿ³¦BÀ¼Ò2	¹°èÂÄ¾µ 2	o9Uµ7X 	 2	©©;ulîã2	 £÷±2	û*çÝèî2	[9£³LN 2	½&lt;w±\ 2	§âX¶òñö[2 	§åÚß&amp;Î³í 2	Vn6ÞR¤E2	D«ãLéïd&gt;2	îÙ|%r®°2	ñÕ$ UÜ2	¹¼²®ð  2	ó~a¨´~H 2	~) AÅ)ÞY2	ÉF-8q¥Ý2	3¸ªe.2	pï2\­¦ 2	@ Ïò·á 2X	7=1Å	B:ê    c    
+ &amp;2	fq§è®ÙE2	ø-wj~Ø2	BeñÁñkäÒóÀ±å2	)ìYJ:Ð5
+2	uÐÿý@r9Ù¥2	IñáÔ^íÛ	ÕÂû
+2	È¸Î¤º=]%&quot;É(2	á³íøÐæí	Ä
+2	5t&amp;ýYGxÄ¥2	y/ó%2TU6
+É(02	 îì úÚÂÜjëª`Çr2	R!MÙ`;¦GDQ2	ôâå#¯&lt;¹å	Ä
+2	³§h¨¯²2	ÐU¨e&quot;Ã,É(02	d«å¼º_ã8ÇØ2	)âÇ®¾áØ2	{&lt;åO¼Ù56¶Ä2	ÃýLàä¢9Û¯Ø&quot;2	­ùÐìÜÌÏ×óÀ±å2	`î=¢¢¥2	2¬¬dÉì¹2	¨Mn¶#ó2	ãw¼Xª·¡2	´r$)zy2	âç	92	!³äX6§ÄuÜrµ2	
+´ò¼å±úÚ¸¡Î2	0¡öµ	!³ê×Ê¸¡2	ë¯`Ç&quot;(iüÜÒóÀ±å2	P/n§ê7ÿ
+2	ÕõWc&#39;¿Ð¥2	 ¸ó^ß´KÃ	ÕÂû
+2	)8 D[q%&quot;É(2	¼TÎ×½aAªå	Ä
+2	ÖÈ+èbðïÝÁæ2	Y¬ÔjOaã®«¥2	G%©BuZ6
+É(02	¿R7Y¡Üjëª`Çr2	 ú­JGDQ2	:Îüi?âáïQ`¢2	×nù:ïuðÝ	Ä
+2	Å(Ê¡ëChª2	ÙsÑYÄ{¹,É(02	((Þ8¦1®Ø2	v$r,{§ÕÖØ2	1ÂÔðP­Ä2	Z¼°yªE$U¢Ø&quot;2	âI	àO1#ûÖóÀ±å2	hK²þ|ä×õ¢¥2	w)Ø×®Wä«¢óÀ2	TkbI&amp;ÿTe	Ä
+2	æàòQÈÉëõñ­2	ÑFE=|É	Ä
+2	ç¾jÁ	ýí¦Ø&quot;2	ßòiïÀ­Ä2	È-õð1)*(02	Or;XùWÃ­2	µJ{
+âîî÷Ò-¢É(02	Ð¤ÐJ)Kc-íØÕÂ2	°]6U_#°G.É(02	Á&gt;b+°5&quot;2	ýÓ&gt;Kp 2	çÆ^ä;ÉïË¢2	°¸ÒËqT·£·&quot;&quot;É(2	 [&#39;Ed¿Òô­2	ÂÂå©9¸¥2	L	Õà¢2	G®#Ú\Jò	Ä
+2	³æzeòR.ÅØ2	Ø¦TðË¥2N	t÷+/ûÕ{  
+    &quot;( 09 24	w¨íNØÒ 
+   2-	ÈC²!¾o 
+  2*	hþ­1ü  
+ 2%	&gt;Ið÷@äZðz 
+  2	AG&lt;h²4ðÊ      
+ &quot;DQÁæ¢ÜrµóÀ±åã¯ÄÜ×Ê¸¡Î2J	iO°z@µÿ½   &quot;(09¢ÁÅ¢óÀ27	^TÌ*1O§   &quot;(Ü×Ê2b	+_åüf 
+&quot;(0`r¥ö&quot;äÁ(¥9D2E	¬Ýz{óÂ    ã¯Ä2	Aål×;ªÉÎ  
+   
+ 
+ 	  
+      &quot; (0 9 D Q` r¢Á æÅ Ë¢  Ä
+­ Ø&quot;0¯9¢óÀ×Ê¸¡ªó2&lt;	T¾ZÛÖ   09DÅ2)	¨áÉB½TUÌµñ$09Åö&quot;äÁ(2³	ýUgè×ó¶    
+     
+  &quot;(09D Q ` rÁæË¢ Ø±åã¯ÄÜ2Y	Bb¯¨9Cê±(  
+ &quot;(09Áæö&quot;äÁ(2v	_CºUÌö    
+  &quot;(Q`¢Á Ë¢ ÜrµóÀ±åÜ×Ê2	Qø»«Ù 2H	2±m..Ì¿  r  ¢Á æã¯Ä29	ï(S»ë*ôñ  
+DQ±åã2¡	¹Íñ[_N» ÿµ   DQ` r¢  Å Ë¢ Ä
+­&quot;É(0¯ÄÜ×Ê2=	NX^µ­Áñù  Åªó2_	
+õ¥ðâ&#39;Aª    
+Q`r¢ÅÜ×Ê2	áR´G¹Ë	   	 
+(0r­É(0¼`Ürµ¢óÀÎ¥2C	Åíîøû.ûöëò   
+ 09¯ÄÜ2»	&#39;`rªDt$ï«        
+     (09DQ`¢ÁæÅ Ë¢Ä
+Ø&quot;¼`Ür2Ø	a.ÀºKÏ   *    	   
+       &quot; (09r ÅË¢Q¼`Ür 
+µ¢ ±åã¯ÄÕÂ2	§Ò4:bü&amp;    
+    9   &quot;( 09 D Q`    ¾â26	[´q# 3Ó  
+ (09 2	³©#Þýä\¯ 2f	«w±$£
+    
+     &quot; ( 0 9 DQ 2B	\h©ë  
+ &quot;(092B	¡ºWàK.ß  
+   &quot;(Q`2	&amp;P¹m|	=i 2&gt;	ÕO÷§4µ  
+  &quot;2)	¬°X°uËW 
+  22	ctLe¿ 
+
+  
+  2)	HÒú7h-P] 
+  2	EúIò$ÄðÊ      
+ &quot;DQÁæ¢ÜrµóÀ±åã¯ÄÜ×Ê¸¡Î2J	Á°^âyìÿ½   &quot;(09¢ÁÅ¢óÀ27	f!À¸§   &quot;(Ü×Ê2b	fúñýºÝ%åüf 
+&quot;(0`r¥ö&quot;äÁ(¥9D2E	¦Ô#W÷µóÂ    ã¯Ä2	6Ù~Oõ©hÉÎ  
+    
+   
+      &quot; (0 9 D Q` r¢Á æ Å  Ë¢  Ä
+­ Ø&quot;0¯9¢óÀ×Ê¸¡ªó2&lt;	»  *GÄÖ   09DÅ2)	?°¯0òµñ$09Åö&quot;äÁ(2³	ªô6ðtó¶    
+     
+  &quot;(09D Q ` rÁæË¢ Ø±åã¯ÄÜ2Y	]6l^;^ïê±(  
+ &quot;(09Áæö&quot;äÁ(2x	fÇ¾zeÉÐÌö    
+   &quot;(Q`¢Á Ë¢ ÜrµóÀ±åÜ×Ê2	{õ7D 2H	Õß¶)¿  r  ¢Á æã¯Ä29	I²#þð¾ôñ  
+DQ±åã2¡	ÇéxRhÿµ   DQ` r¢  Å Ë¢ Ä
+­&quot;É(0¯ÄÜ×Ê2=	âã)LH6Äñù  Åªó2_	hMÀª    
+Q`r¢ÅÜ×Ê2	I6ÊÃsé¹Ë	   	 
+(0r­É(0¼`Ürµ¢óÀÎ¥2C	B^ùû&quot;àëò   
+ 09¯ÄÜ2»	óÅÔÖÃ\àï«         
+    (09DQ`¢ÁæÅ Ë¢Ä
+Ø&quot;¼`Ür2Ø	ãÿëñâ üÏ   ,    	   
+       &quot; (09r ÅË¢Q¼`Ür 
+µ¢ ±åã¯ÄÕÂ24	MÂ þÓMð®¦  
+   2&gt;	9Ì©  
+     2:		Õë7­³  
+  &quot;2H	rùxs³&quot;Øü  
+     (0 2¢	:8òéB?     
+     &quot;( 0 9 D Q ` r    ¾ â ¾ 2	ªÂ-zú(ü !      
+ 
+       &quot; (0 9DQ`r ¾â2&amp;	Nj-tð°½  &quot; 2	J9ÏÔ!Ó3  2)	*ZcE¥_¥Ú]   	  2	ùM3â±G2	ñî½z5Òöïv¡2	õ³hj´xÙôÙ¦2	9Û®UÂgôÙ¦2	yGá{[?Uð,,32	¤îFSw-û;õ:D2	Eþ8bÍ	û;õ:D2	â×&#39;u«; 	
+£Àý²þ2	¶þü$íµ$!Ñ(2	]waÃîZ°0,32	ä&lt;«w%ï³°0,32	(idO~À^2	¬nc«Ò±8à:3õ:2	Nè¬jmà:3õ:2	¼ôgë°|¨0æ/á@2	¿û$¤­,¨0æ/á@2	¬¼ ¡( Ö
+
+£Àý²þ2	&quot;ëîY~6{Ù*Ú)÷62	óZÎ¡Ó2	gúhÙã×.Ý	Ý¼
+2	7,æÉ=2	ùó^6+óÆ¯2	æ8s |-~ÞÝ;õ:D2	9\¯N&gt;ð6ãÝ;õ:D2	Ò ©e+Ò)?á!2	¢©&amp;±*tW@á!2	|mê s§¹ÙÊ		Ø2	FKp?¢Ã		Ø2	AU&#39;mz¼Þ
+	Ø2	&gt;d8¥T
+2	QXý0rúÒÙ¦2	~ÐuMeÙ¦2	kÂt/_22	ÅB!¹{&lt;2	SÛE¯ 22	Û2Òq¸ 4B­Ü äÄ	Ø21	¸Ò¥öÊæ )4BTk­ Ü2&lt;	Áðz¸¯ð$4B­ÜäÄ¾	Øíï2	}ÖÅÉKÝcáþ 2	QøÖM40s2	Më³íÉf2	9ØMsáZÒ  è2	&lt;à± é«Cy2	Eó&amp;Ô¿2	Û]g«_cf2	¡­Ì}Kk2	ïAxºáQ2	ª|f¶(û2	;ù¶a¶°2	¼Õ±Ål+æ2	UÐZæÛ+å²Ô¾ú2	tá¹lDÛ2	dù¹q&gt;e 2	MÂwÜ6w¼2	Lö&gt;2	5ÝËÃâÓâ2	úÙ¼,~nà 2	8±	Ù
+j2	iqRÀ¨k2	&lt;p´sò3Z è2	0=±×g2	ÏÒßØ}xéÿ2	ðýREÀ«þÁ2	aÓ£R&#39;U2	Ù`ÒÇ_2	§¾e3¦2	±\©¼¢ñ  2	/qân+]¾2	L5HPhî2	ºÄ;gÕÁ#2	ãÊÝ·2	ßNk¼BiAZ2	SyKpêÙ¾2	xaµ¶	Î¢ â¾2	¹ÆÎÚèè2	JÀn£[ºxw2	²uå:öy?ÆÖ	§2F	]³E;Nù_®³ ( 7Lð§Øâò): 2	¾sÏet$©¤(7Li Ë ð § Øâ ò):ÑP ïoª×àª¿¿çÿåÒ2	´­ßF=ª 2	Øøó¨`a 2	o,ß.-,Æ 2	Ø÷ÀBL 2	S²Î28 	2	¸ý55&amp;~5 2	¶r&#39;}_ð	 
+2	ÐõÀàb$2	((#A 2	]ºX©ÍÄ2	§|u3ÒÐ2	­P°2	·?fX°ªC2	3¾µà¹Ò_2	G&lt; ©{ 2	£çÕ;e·æ2	aÜw4ûn2	ª[¤rh2	Ã,!Öa2;	T°uÁÈþ    i Ë ð2&#39;	.Ð4nº½i Ëð2	ñmÝQPO 2	#â^!×^2#	
+a0HÿÜ:s&amp;	2	?ÁÂ¡ßÆ*¨2	ÿ0S[x¾`2	¹Ì8| XÊà2	êP¿è=&quot;Ú2	Í×¯:°&amp;ñ/2	.ÞÒ#¾¡2	bPÈ8Æ52	ÈÆÃ­[1¡2	ÖBàgÉ2	Üù]qµ-2	è%N2wÓÓ 2	+~3Ä¹¦. 2	ÂsíÑ½àÛâ 2	èñgôû)]û©+C2	]ÊtwÏé¤­u©+Cÿg2	èHj°k µ 2	 ïF é 2	ï7-¥]E2	ª¶%ç 2	X[Ý$ÃÖW 2	c·Êt 2	Â¥xâ/?Ê 2	W&#39;ûÑ2	¿1fÄl2	»6Tô÷c2	ºn0þfj 2	Q:õQû8B 2	êý	Q2	P!Àsæ# #2	ë29=O2%	:T&quot;Ék  ´   
+2	@²ì¦)] 2	Þ­ø]Ã2!	²! v;=wº¯ÒÜÿÿÿÿÿ»¯ÒÜÿÿÿÿÿ2	k(±×2	½ïªbÑ7[2	á/Ê­iBI=L2	7rèâ( 	2&quot;	\_$ÁêÅuïÄ#/@ Ù 2	B¬÷Ýë!ö2	pïá¨+_2	ô5Òùàz2	ÇTíc!ý­o o2µ	º&lt;ðÕcd4Êê»þ©ù§ç¦õ¢çåù8 ¾ùõUéÏéV ãÚZÖá¶ ùÑ· §å ø¬ûý ö¥å©ò¼©Ð ÆæÙì 	¸þê² øø¸ß×ß Çí ÑÄï ñ¯¾ ÁâìÙÿí¬·Àìò× Ñúü Ø¿¨þÉ©¦îÊ ÍÙÕÍ¥¯ ±¼±´æÕË 2	Ä´¿ 2	`g#JXZ 2	ÏÎAÆûøú2	
+u
+=Y%Wh`r2	²Ä+rÔý2	S&gt;8dq,áÍÒ	­âÿÿÿÿ2	­§¾ÛÙºE    2	Q¶£·ü	-2	gg,Åáî«	Nÿÿÿÿ2	 ¸ÛÈsÁ 2	=1½ &#39;)0æ   2	M÷Ã«B_   2	Õ\³nåvýC2	þÐnÓöF&amp;Æ2	0Å[^Y{û2	][w°#ÚÀÎ2	9ÜF/=2	&quot;Ú_i£û2	; ?Ö1¯mæÿ2	¨zi7!2	Gy7
+2	»µ{ãÄº&#39;2	Aít³72	OÖÍJ&amp; 2	Vcé¶âÄ/ 2	õ&gt;Çªrª 2	GzRÂ²Ó2	¸äUoã% 2	íhFú³2	UV&amp;KÇ«k&lt;2	=ÑYÌO Ñ2	ò@áeUcÇ2	j¹Ü¢^2	ùËêsÍ2	¤ì¸äyú2	)©Á·Ð2	K×¶» d 2	!9Yä2	·ÅÝö÷õT2	gÌKç2	Qý¿·íH±#2	3qJ3¨¨ecùïv¡2	óH©äú42	º~dESâCD 2	Rï&quot;[ºþ¸ 2	ÖöGG|ùïv¡2	YBs0é?òùïv¡2	ãc²·£H ·nk2	º©eûû{nk2	ÿ96Ü2	ì%¾-ø2	y«Âôïôã	 ÿÿÿÿ2	ðx¼.`Eúäêj	 ÿÿÿÿ2	n&lt;·hbIrÄ  	     % 1 A V q ÄÔÀÎ  ÷6¬H2	ô³5ì«Q2&#39;	ÐI
++J$lx 	AV2	L2Ë°ÏþÂ¡¿½ñ§Ë2+	Bÿ:ìÕp¤ï§Ø
+ª× ¿î2	Þ×ÉoÞ»÷°  	     % 1 A V q  ÄÔÀÎÿÃ
+î 
+¤¥ØÙ 2+	&amp;»F÷}é¤Ì  	   2Í	KdQs4Îü    		  
+   % 1 A V q  Ä  ÔÀ Î ÿÃ
+î  ÕÚ)÷6¿}¤¥ÛÐù®ñ2¦	ønåkÍN&lt;ý´%1A q Ä  ÔÀÎ ÿÃ
+ î  ÕÚ)Ðù ®ñâÞªð³¤¶ÛÔ#×«.À=2¦	_ÉP·k»´%1A q Ä  ÔÀÎ ÿÃ
+ î  ÕÚ)Ðù ®ñâÞªð³¤¶ÛÔ#×«.À=2¸	Ùðí¾  	     % 1 A V q  Ä  ÔÀ Î Ã
+î  Õ¿}¤¥ÛÐù®ñ2^	©@³x¹Ç)ì§     	   %1 A VqÔ2¢	ìrdyèª	    % 1 A V q  Ä  Ô ÀÎÃ
+î  Õ¿}¤¥ÛÐù®ñ2¢	Sõ ¯ù-Ù©	    % 1 A V q  Ä  Ô ÀÎÃ
+î  Õ¿}¤¥ÛÐù®ñ2h	Ñ²Nc×p=     	   %1 AVÎÿÃ
+Ú)÷62	¯ Cþmç±ÿ»    % 1 A V q  Ä  ÔÀ Î Ã
+î  Õ¿}¤¥ÛÐù®ñ2P	ÜùI1K?á;  	  %1ÎÿÃ
+Ú)÷62	äÀ *÷ Á 2	X¹yFi¿&quot; 2	8ÜÿVBÄ¾2	çÅT[Ôú@!2	¨
+g¢&lt;Ún!)32&quot;	¿åðáñ7ð) 3@ Pd2	Gª¬Õó2	2	g(- ù 2	1×*7aC	2	¥s­ 2%	Ösb=Ñõ·Å±â÷&#39;à8ÔPÒr2	mÀÄ_N³
+ëÓù 2	ì\|Xµ½âã®³µø 2!	×jôq®;Sä	ô÷&#39;à82	Úu³CÃ
+ËçÉ 2	øzv·«Q=ÄÞ
+ªÂVüz 2	ýTVG«´
+ 2	w·¬ëë°Þô2	UÔ÷ëÍ
+ 2	­9­f2+	êAoï¯&quot;¥Ä #0AX£Þ®2+	Çù·&gt;ºµõ×#0AXx£2#	Ö(.ðlh#Þk³´â2	ñ·à!Q 2&quot;	ÜXå {9á`r¾âúÁ2	¢#ñÈÛ2	Ýf&lt;³Þ&lt;£j 2 	Pf&#39;IðöÎ]09DQ 2&quot;	#FY­½Î9D úÁ2	eröÊ=âa±&quot;9DQ`2&quot;	uJ0µ´á`r¾âúÁ2	ý$¹¡5,¦2&quot;	¤·94(òÌï9D úÁ2	§&lt;IÊú®
+2	wÒ¯Hª2	&quot;HÔÖÄ
+2	íq¸RÇN
+092	-ê&lt;dm¡2	=cCDÁ_
+2&quot;	¶¥p±.QÎ`r ¾úÁ2	Õ¾Ä²ÆÃ}N&quot; 2	NZkÊgw²
+2	ÇÿTÆö\ 2	$Ä$BÊLò
+2	áÄgÆ 2	|VaHp&lt;ä 2	ÏAÁK%Ðm¬ 2	Ò.Y&#39;UPg  2	u×R7]Â2	½¸Ùê
+2	x©Ðùä}¨3
+2	8Fâuåu 2 	²Í¼LÃj09DQ 2&quot;	_MÈM
+1ÿ9D úÁ2	êå_èÍ×ÿ±&quot;9DQ`2&quot;	_+q&gt;úQ`âúÁ2	*mWæ$=Ù 2	ÏÍVAr2}B
+(02&quot;	·}:ñOµ9D úÁ2	È9Ûo%ÆJ±&quot;9DQ`2&quot;	,USKºßÎ`r ¾úÁ2	, \ã¨r 
+2&quot;	Ùø{.£Y9D úÁ2	ËGÂ$ 2	Åñí£2¦*2	 ¬i£H¿£ 2	ó¿®êÌÑD
+(02	j`YVÕ{2	¡¬!¸t
+2%	¯b@_üÒ&lt;/
+ 2$	eò&lt;)åEÐÜÞ®øÿ
+ú2	öJÑSOx£Þ®2	ÞÒVQaGÅDøÖÒ% 2!	Æ(§ì=LjûÞ®¬Ö2!	0ÖÍÞ¥Zÿ
+ÖÒ%32$	a°|`Êñùì/®¯øÒ%32$	
+õºùi
+Þ£Þ¯øÿ
+ú2&quot;	Q¯oÎ\ëÇïAXÞ®ú¬2	þÊpÉ&lt;
+ 2	])xà»ÏÉ
+ 2	â¿Ãó\8ô 2	õÇ_Øî³ÿÎ
+Î 2%	îHÚ­,³ÍD
+ 2	Ï#µa*Ù@!2	3;þDH¨ûn!)32&quot;	bkâñ$°ð) 3@ Pd2	J»CÎZ	2	û -ÍË~ß 2	U
+«];	2	G·;ôç 2%	 ÌÌwz}Å±â÷&#39;à8ÔPÒr2	]¿´e\
+ëÓù 2	õÅÝ¶ð½âã®³µø 2!	UÏ;ûTËSä	ô÷&#39;à82	$ vLr
+ËçÉ 2	4#Z2ZüäÄÞ
+ªÂVüz 2	5bXêf)úF
+ 2	VK\IÂó62	Ö®Û(}BYó
+ 2	:sÚªÉÔ2+	m \Ä #0AX£Þ®2+	|ÝÈëU×#0AXx£2#	eÀÉéqAÞk³´â2	?CaoÆ;¯e 2&quot;	 S«£ßá`r¾âúÁ2	&gt;)=ð2	&amp;«HîH0@ 2 	bÒÓåìoþ09DQ 2&quot;	V
+¦ºçÙ³9D úÁ2	ÃÏnï¢á@±&quot;9DQ`2&quot;	äu!Mõ^á`r¾âúÁ2	üûdeÞ¾2&quot;	¸ñi×\¡¿ß9D úÁ2	¨¤Ù	0
+2	÷â
++â?2	¬Ñ·ÇÑ~
+
+2	Ïl$ÓBN
+092	¤*iG=Æ¿2	Sv¦;?])
+2&quot;	Yi;4ºÙñÎ`r ¾úÁ2	æÿ[é0òN&quot; 2	ú¶?&quot;ª0³
+2	ßÐJW&quot; 2	-oÐé8s
+2	dL±ä®D 2	äê*4 2	7Iµ|ç9È 2	&lt;@º   2	S(ø®2	èÔÅñA
+2	TïJaº)s
+2	Ë¬Rçâ÷Ûk 2 	;Ùç4CwI09DQ 2&quot;	WÂdV)ÿ9D úÁ2		¹òPGs±&quot;9DQ`2&quot;	9uè¸GQ`âúÁ2	´¦Y~ 2	Ë4y Î38B
+(02&quot;	sF)è9D úÁ2	0+Á&#39;~±&quot;9DQ`2&quot;	1É»ÄÎ`r ¾úÁ2	²Éûð
+2&quot;	Sû&#39;f9D úÁ2	nDÔÛü46 2	»ÁÎ¦s2	¡üÛ¸­¹ËÊ 2	zöÁ®YDjD
+(02	´®§Ú©-2	~rË³é¾ÍÜ
+2%	Á6D)Þ/
+ 2$	óÖ$Zò¬Þ®øÿ
+ú2	óN2ÀÌÎx£Þ®2	¥/ÉQ]KI&amp;ÅDøÖÒ% 2!	ÄÊ&amp;B¦ûÞ®¬Ö2!	ôHPÝóëGµ¥Zÿ
+ÖÒ%32$	ø¾ö´Xì/®¯øÒ%32$	ÈWi\é-Þ£Þ¯øÿ
+ú2&quot;		n«J\ìïAXÞ®ú¬2	ÿj§aB¯
+ 2	¼}FE
+ 2	?~Np~ã 2	ÔÎ·ÃHCRî³ÿÎ
+Î 2%	D9ïyID
+ 2#	ucÔe,] &quot; 2#	 ®ï¿pIdå] &quot; 2@	G¡P®ü½n|  Ç     
+ 2M	ªàÃ/.       
+ (02/	$þgaPL{? p 
+  2	&amp;Ë
+ñw  
+ 2G	ùÅ¦ AÚ  Ú 5 	    
+  2	pØ	ëRÝf 2&amp;	¹¯¨î] Í (0úÁ2	÷¹ðÕÚõ
+ 2	Wâ*×d 2	R%ôíâJô  2+	Ë¨Hè. öö ®Ç# 9ñB 2%	7¬
+ÛÍOP   DQ21	&#39;ÚLn}È¢  
+r2v	¶èÈ&lt;¨VåL_¤íÉ¼Ìâü
+ÝÁöÙ!*æ4BÝR¾«ð
+ ÿÿÿÿ2L	B69¤Ø   &#39;É¼Ìü
+Ý2	¹0Çã
+fY  	 2a	ðïâFR)zý¡VqÔÀ ÎÿÃ
+ ÕÚ)÷6¬H ÛÐù
+âÞ 28	Ãlñö³æá	 !&quot;#%(5 2?	=:ôOf*°¯ö ¹  ÷$*ì/ »6ÿ=29	u¾Û¡T¶³ è þ«Á ¹ ÷$ 2		[aòÐé»â¿¿2	Îè:|Ji 2	ª\ÉôxË?	 2(	yÌÈ®Zö$èÇ`r  ¾ ¯ù	 2`	Ò&amp;îIÄäÎäüÌ 09  Ä ìÊ ¥! È&#39;/ 2-	I\Oûã~ãÃ~ û¤ Ã ×Â&quot; 2P	¯}Q
+k¦-ÒªÄ ÔÀÎ ÿ Ã
+î Õ¤¥ØÙ20	x	¸ò+ÜÓqÔÀ ÎÕÚ)÷6¬H2,	&#39;ùÕi ÌDÎ ÿÃ
+ î  2	ç	(ÐµÀ 2	åvIäÛô´! 2	¸uñÛ¬®S 2	qXh»¶ßëì2	Sâ9¨Á2	rÚuøB2	ÈÇ¿&#39;ä	ê2	¼µj©\ 2	#
+	\ò+  	2	n6rc b2	ùdtMy32	¿Ì6NOØ%2	8½j4±2	\N
+ôø2	FÎÎ2	VtC°ny 2	ç Æ²Ú2	M¢áº2	t®ç2	àú8ªµ&lt;2	¾Ä¦,52	%ú&quot;Ëº4»2	ðP`0/(2	:tZóû;ß÷2	W|ÕÝJÛw2	×Aìg©2	öÔaå²0 2	ívÈQ¾@2&lt;	îÉyy¨ ¾  n O 
+   2Q	æaäÑ9Zx  Á    	  &amp;(-02J	öOü&quot;²µ  ë      	  2	mïW,ûrÍ 2	Æ¬¯8W  
+2-	c°Ü(*×Ö3
+°Ä½ã ±Ëáß-×£42	æbÑä
+2	³ ÛÿäÛS2&#39;	Y+	K¯2	&quot;ÕK$VRC§2	=é| 2	&amp;£qË{|å2	3d­Õ£z:2	`GPhºÀ02	¡÷×÷Ñï?2	ÒD½2	n#çC þ»Õ2	JT/ËCef	2	qÞµÓÝMÊS2	ØÉ# ÌMîÈ2	 =åvêG32	àÂ_àtÀ2	ì¦cRãH]è2	-T	&#39;[=!2	ÁVáöå2	ÍR~²¢2	4&lt;è8­ý2	RÈÃ®P;-Ñ2	g=Aî:¬2	JI\#T:2	KQº· «^É2	°.ÇÇô(82	µ[Ø1nê2	_I&quot;Ps\2	@O1)na2	ÂêHwD2	¹÷+¿L×2	Õ¥É9Ï2	÷ÝçØn)à2	­þ)òÑt2	Dç4Òvë/c2	(2-_rÞó2	ñgê(=6­2	 ¾GPhh2	 Lâ)oË2	«o_Ô×2	ámàt2	+|^Nº2	z kË·2	]íÆ!2	QÐ9I/b·2	»TóYàoÚ2	t4ìWÉô 2	»ûTÙY[~ 	2	iCKÌ* 2)	¼D}þ*P  
+9D2	æêVÖf 2	$»Ægú&lt;³C &quot;(2&quot;	}vöÀ  ¾2&quot;	ñX&quot;%»pÀ  ¾2	J_Y[&gt;S 2	b½z4êÏZ 2	£w±^37´ &amp;2	o/&amp;r%¾Dj 2	úå&quot;ïà  2	ØAÔÓ¡+$ &quot;2	%¬GüØYé  2	R ¾ÇHôI] 2	&#39;#§K¨P DQ2	m.oÊ¾!]  2	ÁÊcÌ©   2	þ&gt;Z 2	ÿrGMÅ 2	®gab2	9Op¤Ê&quot; &quot;2	½çº¿b02	wCGù
+îô2	`9{ùG	+­õ
+ &quot; 2	ÅÓÙuà 2	ð´Å]µX 2	Áí!|sDµ 2	îlìe`¯´Ã½¤ÛáÒ 2	,QÌ«kà´Ã½¤ÛáÒ 2	lÏkÿø
+; 2%	¶rVóÎÛ&gt;* 2	{512	:h¡_&#39;_¿2	±HÅæ.2	^¯?É	2	IÚS\Ù2	Nº{à6{	 2	pþªÆrwñó	 2X	©ÊíòKÜ¥  #)0 9 CO ]n ¶×¬â2	Ó|1êÚ³T     	# ) 0 9C O ] n   ¶ ×þ ¬â¢îÍ2	spïäZ2ï2	Íªè í0¶Ô2	ø9:7v(2	è0ÙQj2	qåÖzM2	X	J¹³¥2	^¬îz 2	Oþ­@Ô©Ð2	EÞA+2	À\g²Y&#39;2	;Å&gt;Èe$2!	Wâ¦p¿&quot;È&#39;ÐéêþÿÿÿÿÑéêþÿÿÿÿ2	¥( ø÷eq2	àryÆ½âöÍðµ÷Íðµ2	8p©=zröÍÐ¯÷ÍÐ¯2	qíÍ ²TÎÏ2	°¨\&lt;2	¨P&#39;%lµ  2	ò°BvhbÛ2	ÆO·¶Ìw2	_},\Ïá2	rÉÁçS2	,)Ó»y(©2	¼PÅ+¥H2	LqÐáæî2	Ýýj¹-Õü2	
+°ØÕ¬µ±K2	¸ñüõâ»(¤2	yi²ÓûüýW2	bÊÆúzÀz!
+unden   ( 8 @Ëí£HPXËí£r z
+ en   ( 8 @Ìí£HPXÌí£r z!
+unden   ( 8 @Ðí£HPXÐí£r z!
+unden   ( 8 @Ñí£HPXÑí£r ÊÍÑÄÙÒÒÄÙØàèð </code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (699 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Content-Type: text/plain; charset=UTF-8
+Content-Security-Policy-Report-Only: script-src &#39;none&#39;; form-action &#39;none&#39;; frame-src &#39;none&#39;; report-uri https://csp.withgoogle.com/csp/scaffolding/asuacrsguc:61:0
+Cross-Origin-Opener-Policy-Report-Only: same-origin; report-to=asuacrsguc:61:0
+Report-To: {&quot;group&quot;:&quot;asuacrsguc:61:0&quot;,&quot;max_age&quot;:2592000,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://csp.withgoogle.com/csp/report-to/scaffolding/asuacrsguc:61:0&quot;}]}
+Date: Sun, 27 Dec 2026 15:04:51 GMT
+Server: scaffolding on HTTPServer2
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+Alt-Svc: h3=&quot;:443&quot;; ma=2592000,h3-29=&quot;:443&quot;; ma=2592000
+Accept-Ranges: none
+Vary: Accept-Encoding
+content-length: 2
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (2 bytes)</summary>
+				
+				<pre><code>OK</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Ensure that your web server, application server, load balancer, etc. is configured to enforce Strict-Transport-Security.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1:8000</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-2">Server Leaks Version Information via &quot;Server&quot; HTTP Response Header Field</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/02-Fingerprint_Web_Server">WSTG-v42-INFO-02</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/497.html">CWE-497</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The web/application server is leaking version information via the &quot;Server&quot; HTTP response header. Access to such information may facilitate attackers identifying other vulnerabilities your web/application server is subject to.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (670 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000/ HTTP/1.1
+Host: 127.0.0.1:8000
+Proxy-Connection: keep-alive
+sec-ch-ua: &quot;Google Chrome&quot;;v=&quot;159&quot;, &quot;Not/A)Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;159&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Language: en-GB,en-US;q=0.9,en;q=0.8
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (155 bytes)</summary>
+				
+				<pre><code>HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.10.1
+Date: Sun, 27 Dec 2026 15:03:54 GMT
+Content-type: text/html; charset=utf-8
+Content-Length: 535
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (535 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.01//EN&quot; &quot;http://www.w3.org/TR/html4/strict.dtd&quot;&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=utf-8&quot;&gt;
+&lt;title&gt;Directory listing for /&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Directory listing for /&lt;/h1&gt;
+&lt;hr&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;config/&quot;&gt;config/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;evidence/&quot;&gt;evidence/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;reports/&quot;&gt;reports/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;src/&quot;&gt;src/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;templates/&quot;&gt;templates/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;tests/&quot;&gt;tests/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>SimpleHTTP/0.6 Python/3.10.1</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Ensure that your web server, application server, load balancer, etc. is configured to suppress the &quot;Server&quot; header or provide generic details.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-1-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Low</span>, <span>Confidence</span>=<span
+							class="confidence-level">Medium</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1:8000</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-4">X-Content-Type-Options Header Missing</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/693.html">CWE-693</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The Anti-MIME-Sniffing header X-Content-Type-Options was not set to &#39;nosniff&#39;. This allows older versions of Internet Explorer and Chrome to perform MIME-sniffing on the response body, potentially causing the response body to be interpreted and displayed as a content type other than the declared content type. Current (early 2014) and legacy versions of Firefox will use the declared content type (if one is set), rather than performing MIME-sniffing.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.</p>
+
+<p>At &quot;High&quot; threshold this scan rule will not alert on client or server error responses.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (670 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000/ HTTP/1.1
+Host: 127.0.0.1:8000
+Proxy-Connection: keep-alive
+sec-ch-ua: &quot;Google Chrome&quot;;v=&quot;159&quot;, &quot;Not/A)Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;159&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Language: en-GB,en-US;q=0.9,en;q=0.8
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (155 bytes)</summary>
+				
+				<pre><code>HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.10.1
+Date: Sun, 27 Dec 2026 15:03:54 GMT
+Content-type: text/html; charset=utf-8
+Content-Length: 535
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (535 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.01//EN&quot; &quot;http://www.w3.org/TR/html4/strict.dtd&quot;&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=utf-8&quot;&gt;
+&lt;title&gt;Directory listing for /&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Directory listing for /&lt;/h1&gt;
+&lt;hr&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;config/&quot;&gt;config/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;evidence/&quot;&gt;evidence/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;reports/&quot;&gt;reports/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;src/&quot;&gt;src/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;templates/&quot;&gt;templates/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;tests/&quot;&gt;tests/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>x-content-type-options</code></pre></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Ensure that the application/web server sets the Content-Type header appropriately, and that it sets the X-Content-Type-Options header to &#39;nosniff&#39; for all web pages.</p>
+
+<p>If possible, ensure that the end user uses a standards-compliant and modern web browser that does not perform MIME-sniffing at all, or that can be directed by the web application/web server to not perform MIME-sniffing.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+				 
+			</ol>
+		</section>
+
+		<section id="appendix" class="appendix">
+			<h2>Appendix</h2>
+
+			<section id="alert-types" class="alert-types">
+				<h3>Alert Types</h3>
+				<p class="alert-types-intro">This section contains additional information on the types of alerts in the report.</p>
+				<ol>
+					<li
+						id="alert-type-0">
+						<h4>Content Security Policy (CSP) Header Not Set</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10038/">Content Security Policy (CSP) Header Not Set</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/693.html">693</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP">https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP</a></li>
+										<li><a
+											href="https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html">https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html</a></li>
+										<li><a
+											href="https://www.w3.org/TR/CSP/">https://www.w3.org/TR/CSP/</a></li>
+										<li><a
+											href="https://w3c.github.io/webappsec-csp/">https://w3c.github.io/webappsec-csp/</a></li>
+										<li><a
+											href="https://web.dev/articles/csp">https://web.dev/articles/csp</a></li>
+										<li><a
+											href="https://caniuse.com/#feat=contentsecuritypolicy">https://caniuse.com/#feat=contentsecuritypolicy</a></li>
+										<li><a
+											href="https://content-security-policy.com/">https://content-security-policy.com/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-1">
+						<h4>Missing Anti-clickjacking Header</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10020/">Anti-clickjacking Header</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/1021.html">1021</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options">https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-2">
+						<h4>Server Leaks Version Information via &quot;Server&quot; HTTP Response Header Field</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10036/">HTTP Server Response Header</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/497.html">497</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>13</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://httpd.apache.org/docs/current/mod/core.html#servertokens">https://httpd.apache.org/docs/current/mod/core.html#servertokens</a></li>
+										<li><a
+											href="https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10)">https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10)</a></li>
+										<li><a
+											href="https://www.troyhunt.com/shhh-dont-let-your-response-headers/">https://www.troyhunt.com/shhh-dont-let-your-response-headers/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-3">
+						<h4>Strict-Transport-Security Header Not Set</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10035/">Strict-Transport-Security Header</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/319.html">319</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Strict_Transport_Security_Cheat_Sheet.html">https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Strict_Transport_Security_Cheat_Sheet.html</a></li>
+										<li><a
+											href="https://owasp.org/www-community/Security_Headers">https://owasp.org/www-community/Security_Headers</a></li>
+										<li><a
+											href="https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security">https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security</a></li>
+										<li><a
+											href="https://caniuse.com/stricttransportsecurity">https://caniuse.com/stricttransportsecurity</a></li>
+										<li><a
+											href="https://datatracker.ietf.org/doc/html/rfc6797">https://datatracker.ietf.org/doc/html/rfc6797</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-4">
+						<h4>X-Content-Type-Options Header Missing</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10021/">X-Content-Type-Options Header Missing</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/693.html">693</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)">https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</a></li>
+										<li><a
+											href="https://owasp.org/www-community/Security_Headers">https://owasp.org/www-community/Security_Headers</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+				</ol>
+			</section>
+		</section>
+		 
+	</main>
+</body>
+</html>
+
+
+
